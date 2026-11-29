@@ -1,48 +1,48 @@
 # Profil durable de l'élève
 
-Mis à jour le 2026-11-28. Toutes cadences (bullet, blitz, rapide, par correspondance).
+Mis à jour le 2026-11-29. Toutes cadences (bullet, blitz, rapide, par correspondance).
 
 ## Par cadence
-- Rapide : 812 parties, 50 % de victoires, classement actuel 605 (il y a 30 jours : 477)
-- Blitz : 395 parties, 48 % de victoires, classement actuel 259 (il y a 30 jours : 234)
-- Bullet : 52 parties, 44 % de victoires, classement actuel 137 (il y a 30 jours : 155)
-- Par correspondance : 36 parties, 50 % de victoires, classement actuel 588 (il y a 30 jours : 550)
+- Rapide : 814 parties, 50 % de victoires, classement actuel 605 (il y a 30 jours : 469)
+- Blitz : 395 parties, 48 % de victoires, classement actuel 259 (il y a 30 jours : 211)
+- Bullet : 52 parties, 44 % de victoires, classement actuel 137 (il y a 30 jours : 139)
+- Par correspondance : 36 parties, 50 % de victoires, classement actuel 588 (il y a 30 jours : 579)
 
 ## Erreurs décisives par partie (perte d'au moins 2 pions, position pas déjà perdue)
-- 7 derniers jours : 2.6 (72 parties)
-- 30 derniers jours : 2.8 (441 parties)
-- 90 derniers jours : 3.1 (1161 parties)
-- Tendance : 2.8 sur 30 jours contre 2.9 sur les 30 jours précédents (stable)
+- 7 derniers jours : 2.5 (56 parties)
+- 30 derniers jours : 2.8 (418 parties)
+- 90 derniers jours : 3.1 (1157 parties)
+- Tendance : 2.8 sur 30 jours contre 3.0 sur les 30 jours précédents (stable)
 
 ## Types d'erreurs décisives (30 derniers jours / total)
-- erreur positionnelle : 440 / 1324 (étiquettes automatiques, approximatives)
-- pièce laissée en prise : 351 / 1164 (étiquettes automatiques, approximatives)
-- menace adverse ignorée : 133 / 456 (étiquettes automatiques, approximatives)
-- gain de matériel manqué : 130 / 434 (étiquettes automatiques, approximatives)
-- mat manqué : 86 / 295 (étiquettes automatiques, approximatives)
-- fourchette subie : 73 / 259 (étiquettes automatiques, approximatives)
-- mat subi : 36 / 125 (étiquettes automatiques, approximatives)
+- erreur positionnelle : 413 / 1326 (étiquettes automatiques, approximatives)
+- pièce laissée en prise : 327 / 1165 (étiquettes automatiques, approximatives)
+- menace adverse ignorée : 124 / 456 (étiquettes automatiques, approximatives)
+- gain de matériel manqué : 118 / 435 (étiquettes automatiques, approximatives)
+- mat manqué : 84 / 295 (étiquettes automatiques, approximatives)
+- fourchette subie : 64 / 259 (étiquettes automatiques, approximatives)
+- mat subi : 33 / 125 (étiquettes automatiques, approximatives)
 
 ## Phase de la partie
-- milieu : 2226
+- milieu : 2227
 - ouverture : 1138
-- finale : 693
+- finale : 696
 
 ## Gestion du temps
 - Erreurs décisives avec moins d'une minute à l'horloge : 387
 
 ## Avantages non convertis
-- Parties non gagnées où tu as eu au moins 3 pions d'avantage : 435 sur 1295
-  - https://www.chess.com/game/live/188163291346 (2026-11-27, défaite par abandon)
+- Parties non gagnées où tu as eu au moins 3 pions d'avantage : 436 sur 1297
   - https://www.chess.com/game/live/188205946820 (2026-11-28, défaite par abandon)
   - https://www.chess.com/game/live/188209826744 (2026-11-28, défaite par abandon)
+  - https://www.chess.com/game/live/188233096984 (2026-11-28, défaite par abandon)
 
 ## Ouvertures les plus jouées (victoires/nulles/défaites)
 - blancs, Scotch Game : 39/3/31
 - blancs, Kings Pawn Opening Kings Knight : 31/2/15
 - blancs, Kings Pawn Opening : 14/0/21
 - blancs, Englund Gambit : 16/0/10
-- noirs, Caro Kann Defense : 61/2/60
+- noirs, Caro Kann Defense : 62/2/61
 - noirs, Queens Pawn Opening : 10/0/15
 - noirs, Caro Kann Defense Exchange Variation : 13/1/11
 - noirs, French Defense : 13/0/9

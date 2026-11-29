@@ -1,216 +1,177 @@
-# Séance du 2026-11-28
+# Séance du 2026-11-29
 
-Généré le 2026-11-28 14:41 (heure de Zurich). Parties étudiées : celles du 2026-11-27.
+Généré le 2026-11-29 04:45 (heure de Zurich). Parties étudiées : celles du 2026-11-28.
 
 ## Contrôle des données
-- Parties importées au total : 1285 (blitz 395, bullet 52, daily 26, rapid 812)
-- Parties de la veille importées et analysées : 10
+- Parties importées au total : 1287 (blitz 395, bullet 52, daily 26, rapid 814)
+- Parties de la veille importées et analysées : 9
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Bilan
-- Parties du 2026-11-27 : 10 (rapid 6, daily 1, blitz 3)
-- Résultats : 4 victoire(s), 0 nulle(s), 6 défaite(s)
-- Classement rapide : 599 -> 589
-- Classement blitz : 243 -> 243
-- Classement par correspondance : 588 -> 588
-- Erreurs décisives par partie : 3.0 ce jour-là, 2.9 sur 30 jours
+- Parties du 2026-11-28 : 9 (blitz 2, rapid 4, bullet 3)
+- Résultats : 5 victoire(s), 0 nulle(s), 4 défaite(s)
+- Classement rapide : 597 -> 605
+- Classement blitz : 251 -> 259
+- Classement bullet : 152 -> 137
+- Erreurs décisives par partie : 1.9 ce jour-là, 2.8 sur 30 jours
 
 ## Parties de la veille (récit, sans les solutions)
-1. https://www.chess.com/game/live/188128986736
-   - Rapide (10 min), tu jouais les blancs contre skzive (592) : victoire par abandon de l'adversaire.
-   - Ouverture : Scandinavian Defense Mieses Kotrc Variation.
+1. https://www.chess.com/game/live/188198895870
+   - Blitz (5 min), tu jouais les blancs contre Gokes123 (222) : victoire par abandon de l'adversaire.
+   - Ouverture : Kings Pawn Opening Kings Knight.
+   - 2 erreurs décisives de ta part (perte d'au moins 2 pions).
+   - L'adversaire t'a offert 3 occasions d'avantage ; tu en as saisi 1.
+2. https://www.chess.com/game/live/188198980422
+   - Blitz (5 min), tu jouais les noirs contre abdullaTl (216) : victoire par mat.
+   - Ouverture : Caro Kann Defense.
    - Au coup 10, la position était gagnante pour toi.
    - Au coup 20, la position était gagnante pour toi.
-   - 1 erreur décisive de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 1.
-2. https://www.chess.com/game/live/188129973504
-   - Rapide (10 min), tu jouais les blancs contre AleksaG1 (589) : victoire par mat.
-   - Ouverture : Petrovs Defense Steinitz Attack Symmetrical.
-   - Au coup 10, la position était gagnante pour toi.
+   - Au coup 30, la position était gagnante pour toi.
    - 3 erreurs décisives de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 4 occasions d'avantage ; tu en as saisi 3.
-3. https://www.chess.com/game/daily/1065962780
-   - Par correspondance (3 jour(s) par coup), tu jouais les noirs contre schpounsischpouns (595) : défaite par abandon.
-   - Ouverture : Queens Gambit Declined Traditional Variation.
+   - L'adversaire t'a offert 6 occasions d'avantage ; tu en as saisi 5.
+3. https://www.chess.com/game/live/188200465660
+   - Rapide (10 min), tu jouais les blancs contre bhadresh0412 (567) : victoire par abandon de l'adversaire.
+   - Ouverture : Philidor Defense.
+   - Au coup 10, la position était gagnante pour toi.
+   - Au coup 20, la position était gagnante pour toi.
    - Aucune erreur décisive : partie propre.
-4. https://www.chess.com/game/live/188137038412
-   - Rapide (10 min), tu jouais les noirs contre re_yann (612) : défaite par abandon.
+4. https://www.chess.com/game/live/188204044904
+   - Rapide (10 min), tu jouais les noirs contre ProAT19 (568) : victoire par mat.
+   - Ouverture : Caro Kann Defense Exchange Variation.
+   - Au coup 10, la position était légèrement meilleure pour toi.
+   - Au coup 20, la position était nettement meilleure pour toi.
+   - 4 erreurs décisives de ta part (perte d'au moins 2 pions).
+   - L'adversaire t'a offert 5 occasions d'avantage ; tu en as saisi 3.
+5. https://www.chess.com/game/live/188204638678
+   - Bullet (2 min + 1 s), tu jouais les blancs contre Dias_Onalbek (179) : défaite par abandon.
    - Ouverture : Caro Kann Defense.
-   - Au coup 10, la position était légèrement meilleure pour l'adversaire.
-   - Au coup 20, la position était nettement meilleure pour l'adversaire.
-   - Au coup 30, la position était à peu près égale.
-   - 5 erreurs décisives de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 6 occasions d'avantage ; tu en as saisi 4.
-5. https://www.chess.com/game/live/188138490090
-   - Rapide (10 min), tu jouais les noirs contre notnick_1 (580) : victoire par mat.
-   - Ouverture : Queens Pawn Opening Levitsky Attack.
-   - Au coup 10, la position était légèrement meilleure pour l'adversaire.
-   - Au coup 20, la position était à peu près égale.
+   - Au coup 10, la position était légèrement meilleure pour toi.
    - 1 erreur décisive de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 3 occasions d'avantage ; tu en as saisi 2.
-6. https://www.chess.com/game/live/188139558140
-   - Blitz (5 min), tu jouais les blancs contre Estavroz (360) : défaite au temps.
+6. https://www.chess.com/game/live/188205946820
+   - Bullet (2 min + 1 s), tu jouais les noirs contre poojithdevadiga1 (247) : défaite par abandon.
+   - Ouverture : Caro Kann Defense Exchange Variation.
+   - Au coup 10, la position était à peu près égale.
+   - 2 erreurs décisives de ta part (perte d'au moins 2 pions).
+   - L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 0.
+7. https://www.chess.com/game/live/188209826744
+   - Bullet (2 min + 1 s), tu jouais les blancs contre Abuzar199 (185) : défaite par abandon.
    - Ouverture : French Defense Normal Variation.
    - Au coup 10, la position était nettement meilleure pour toi.
-   - Au coup 20, la position était gagnante pour toi.
-   - Au coup 30, la position était gagnante pour toi.
-   - 9 erreurs décisives de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 9 occasions d'avantage ; tu en as saisi 2.
-   - Ton horloge est descendue à 0:01 ; 6 erreur(s) décisive(s) sous la minute.
-7. https://www.chess.com/game/live/188154357956
-   - Rapide (10 min), tu jouais les noirs contre 76tv (593) : défaite par abandon.
-   - Ouverture : Grob Opening Grob Gambit Declined.
-   - Au coup 10, la position était gagnante pour toi.
    - 1 erreur décisive de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 1.
-8. https://www.chess.com/game/live/188155218684
-   - Blitz (5 min), tu jouais les blancs contre mhmd1529 (245) : victoire par mat.
-   - Ouverture : Scotch Game.
-   - Au coup 10, la position était gagnante pour toi.
+   - L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 0.
+8. https://www.chess.com/game/live/188219828764
+   - Rapide (10 min), tu jouais les noirs contre sujsy (608) : victoire par mat.
+   - Ouverture : Caro Kann Defense.
+   - Au coup 10, la position était nettement meilleure pour toi.
    - Au coup 20, la position était gagnante pour toi.
-   - Au coup 30, la position était gagnante pour toi.
-   - 2 erreurs décisives de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 3 occasions d'avantage ; tu en as saisi 3.
-9. https://www.chess.com/game/live/188160874004
-   - Rapide (10 min), tu jouais les blancs contre soon_zz (585) : défaite par abandon.
-   - Ouverture : Scotch Game.
-   - Au coup 10, la position était gagnante pour toi.
-   - Au coup 20, la position était nettement meilleure pour toi.
-   - Au coup 30, la position était légèrement meilleure pour toi.
-   - 7 erreurs décisives de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 6 occasions d'avantage ; tu en as saisi 1.
-10. https://www.chess.com/game/live/188163291346
-   - Blitz (5 min), tu jouais les noirs contre WardJCleaver (271) : défaite par abandon.
-   - Ouverture : Caro Kann Defense Two Knights.
-   - Au coup 10, la position était nettement meilleure pour l'adversaire.
-   - 1 erreur décisive de ta part (perte d'au moins 2 pions).
-   - L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 1.
+   - Aucune erreur décisive : partie propre.
+   - L'adversaire t'a offert 2 occasions d'avantage ; tu en as saisi 2.
+9. https://www.chess.com/game/live/188233096984
+   - Rapide (10 min), tu jouais les noirs contre Miraz7m (610) : défaite par abandon.
+   - Ouverture : Caro Kann Defense.
+   - Au coup 10, la position était légèrement meilleure pour l'adversaire.
+   - Au coup 20, la position était légèrement meilleure pour l'adversaire.
+   - Au coup 30, la position était nettement meilleure pour toi.
+   - 4 erreurs décisives de ta part (perte d'au moins 2 pions).
+   - L'adversaire t'a offert 5 occasions d'avantage ; tu en as saisi 4.
 
 ## Positions de la séance
 Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint), pense à voix haute, puis joue ton coup. Les corrigés sont dans corriges.md.
 
-### Position 1 : coup 20 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188128986736
+### Position 1 : coup 8 d'une partie en blitz
+- Partie : https://www.chess.com/game/live/188198895870
 - Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r2k4/pp1n2Q1/3p3p/3p4/2n5/8/PPP2PPP/4R1K1_w_-_-_1_20
-- FEN : r2k4/pp1n2Q1/3p3p/3p4/2n5/8/PPP2PPP/4R1K1 w - - 1 20
+- Échiquier : https://lichess.org/analysis/rnb1kbnr/pp3ppp/2p5/1B1q4/3N4/2N5/PPP2PPP/R1BQK2R_w_KQkq_-_0_8
+- FEN : rnb1kbnr/pp3ppp/2p5/1B1q4/3N4/2N5/PPP2PPP/R1BQK2R w KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 2 : coup 11 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188129973504
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r1b1kb1r/ppppq2p/5p2/6p1/2N2B2/3Q4/PPP2PPP/RN3RK1_w_kq_-_0_11
-- FEN : r1b1kb1r/ppppq2p/5p2/6p1/2N2B2/3Q4/PPP2PPP/RN3RK1 w kq - 0 11
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 3 : coup 17 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188129973504
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r2k1b1r/ppp4p/4bp2/3N4/2N2p2/8/PPP2PPP/4RK2_w_-_-_1_17
-- FEN : r2k1b1r/ppp4p/4bp2/3N4/2N2p2/8/PPP2PPP/4RK2 w - - 1 17
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 4 : coup 22 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188137038412
+### Position 2 : coup 15 d'une partie en blitz
+- Partie : https://www.chess.com/game/live/188198980422
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/3r2k1/pp3ppp/2pnp1q1/8/2PP1Q2/8/PP3RP1/5RK1_b_-_-_0_22?color=black
-- FEN : 3r2k1/pp3ppp/2pnp1q1/8/2PP1Q2/8/PP3RP1/5RK1 b - - 0 22
+- Échiquier : https://lichess.org/analysis/r2q1rk1/p5pp/2pbp3/3p3Q/4n1P1/3P4/PPP3PP/RNB1KR2_b_Q_-_0_15?color=black
+- FEN : r2q1rk1/p5pp/2pbp3/3p3Q/4n1P1/3P4/PPP3PP/RNB1KR2 b Q - 0 15
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 5 : coup 34 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188137038412
+### Position 3 : coup 27 d'une partie en blitz
+- Partie : https://www.chess.com/game/live/188198980422
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/6k1/pp4pp/2p1rp2/2P5/1P6/8/P5P1/4R1K1_b_-_-_1_34?color=black
-- FEN : 6k1/pp4pp/2p1rp2/2P5/1P6/8/P5P1/4R1K1 b - - 1 34
+- Échiquier : https://lichess.org/analysis/r6k/p6p/2p1p3/3p4/1b2n1P1/3P4/PP1r2PP/R3K3_b_-_-_5_27?color=black
+- FEN : r6k/p6p/2p1p3/3p4/1b2n1P1/3P4/PP1r2PP/R3K3 b - - 5 27
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 6 : coup 21 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188138490090
+### Position 4 : coup 14 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188204044904
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/r1r3k1/1p1q1p1p/pQ2p2b/3pP3/2P2p2/NP2P3/5PPP/3RR1K1_b_-_-_0_21?color=black
-- FEN : r1r3k1/1p1q1p1p/pQ2p2b/3pP3/2P2p2/NP2P3/5PPP/3RR1K1 b - - 0 21
+- Échiquier : https://lichess.org/analysis/2r2rk1/p4ppp/4pq2/1NbpNb2/8/8/PPP2PPP/R2QR1K1_b_-_-_5_14?color=black
+- FEN : 2r2rk1/p4ppp/4pq2/1NbpNb2/8/8/PPP2PPP/R2QR1K1 b - - 5 14
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 7 : coup 21 d'une partie en blitz
-- Partie : https://www.chess.com/game/live/188139558140
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r1bkr3/1p1p1p1B/p6q/2QRB1p1/8/8/PPP2PPP/2K4R_w_-_-_1_21
-- FEN : r1bkr3/1p1p1p1B/p6q/2QRB1p1/8/8/PPP2PPP/2K4R w - - 1 21
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 8 : coup 32 d'une partie en blitz
-- Partie : https://www.chess.com/game/live/188139558140
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r3k3/1p1Rrp2/p2R4/6p1/8/5P2/PPP3PP/2K5_w_-_-_1_32
-- FEN : r3k3/1p1Rrp2/p2R4/6p1/8/5P2/PPP3PP/2K5 w - - 1 32
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 9 : coup 15 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188154357956
+### Position 5 : coup 27 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188204044904
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/r4rk1/pp3ppp/1q2pn2/1N4Nb/1bpB4/7P/P1Q1PPB1/R4K1R_b_-_-_0_15?color=black
-- FEN : r4rk1/pp3ppp/1q2pn2/1N4Nb/1bpB4/7P/P1Q1PPB1/R4K1R b - - 0 15
+- Échiquier : https://lichess.org/analysis/6R1/N4p1p/4p3/3pQ1pk/6b1/8/2r2PKP/1q6_b_-_-_3_27?color=black
+- FEN : 6R1/N4p1p/4p3/3pQ1pk/6b1/8/2r2PKP/1q6 b - - 3 27
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 10 : coup 10 d'une partie en blitz
-- Partie : https://www.chess.com/game/live/188155218684
+### Position 6 : coup 13 d'une partie en bullet
+- Partie : https://www.chess.com/game/live/188204638678
 - Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r1b1k2r/ppppqppp/8/4B3/8/2P5/P1P2PPP/R2QKB1R_w_KQkq_-_1_10
-- FEN : r1b1k2r/ppppqppp/8/4B3/8/2P5/P1P2PPP/R2QKB1R w KQkq - 1 10
+- Échiquier : https://lichess.org/analysis/r1b2rk1/pp3ppp/1qp2n2/3p4/3P4/2BB3Q/PPP2PPP/R3K2R_w_KQ_-_2_13
+- FEN : r1b2rk1/pp3ppp/1qp2n2/3p4/3P4/2BB3Q/PPP2PPP/R3K2R w KQ - 2 13
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 11 : coup 28 d'une partie en blitz
-- Partie : https://www.chess.com/game/live/188155218684
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/4R3/ppp3kp/3pR1p1/8/8/2P5/P1P2PPP/6K1_w_-_-_12_28
-- FEN : 4R3/ppp3kp/3pR1p1/8/8/2P5/P1P2PPP/6K1 w - - 12 28
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 12 : coup 11 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188160874004
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r1bqk1nr/p5pp/2p2p2/1pb5/2B1P3/2N5/PPP2PPP/R1BQK2R_w_KQkq_-_0_11
-- FEN : r1bqk1nr/p5pp/2p2p2/1pb5/2B1P3/2N5/PPP2PPP/R1BQK2R w KQkq - 0 11
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 13 : coup 30 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188160874004
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r1bR4/1k2n1p1/1pp2p2/8/5B2/r1P5/5PPP/1B3RK1_w_-_-_12_30
-- FEN : r1bR4/1k2n1p1/1pp2p2/8/5B2/r1P5/5PPP/1B3RK1 w - - 12 30
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 14 : coup 9 d'une partie en blitz
-- Partie : https://www.chess.com/game/live/188163291346
+### Position 7 : coup 11 d'une partie en bullet
+- Partie : https://www.chess.com/game/live/188205946820
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/rn1qkb1r/pp3pp1/2p1pnbp/3p4/4P1P1/2NB1N1P/PPPP1P2/R1BQ1RK1_b_kq_-_1_9?color=black
-- FEN : rn1qkb1r/pp3pp1/2p1pnbp/3p4/4P1P1/2NB1N1P/PPPP1P2/R1BQ1RK1 b kq - 1 9
+- Échiquier : https://lichess.org/analysis/r2qk1nr/pp3ppp/1bb1p3/3p4/NP1P4/P4N2/2P2PPP/R1BQ1RK1_b_kq_-_2_11?color=black
+- FEN : r2qk1nr/pp3ppp/1bb1p3/3p4/NP1P4/P4N2/2P2PPP/R1BQ1RK1 b kq - 2 11
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 15 (révision d'une erreur d'il y a 3 jours) : coup 28 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/187901577916
-- Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/5rk1/pp3ppp/8/8/3R1P2/2PQ1K1P/Pq6/R7_b_-_-_2_28?color=black
-- FEN : 5rk1/pp3ppp/8/8/3R1P2/2PQ1K1P/Pq6/R7 b - - 2 28
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 16 (révision d'une erreur d'il y a 7 jours) : coup 9 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/187605723154
+### Position 8 : coup 12 d'une partie en bullet
+- Partie : https://www.chess.com/game/live/188209826744
 - Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/3rkbnr/pQp2ppp/8/8/3q4/8/PPP2PPP/RNB1KB1R_w_KQk_-_1_9
-- FEN : 3rkbnr/pQp2ppp/8/8/3q4/8/PPP2PPP/RNB1KB1R w KQk - 1 9
+- Échiquier : https://lichess.org/analysis/r1b1kbr1/p2p3p/nqp1p2n/1p2B1p1/3P4/1B3N2/PPP2PPP/RN1Q1RK1_w_q_-_1_12
+- FEN : r1b1kbr1/p2p3p/nqp1p2n/1p2B1p1/3P4/1B3N2/PPP2PPP/RN1Q1RK1 w q - 1 12
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 14 jours) : coup 36 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/187154110488
+### Position 9 : coup 24 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188233096984
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/1R6/p3kppp/2p1p3/3p4/4q3/5RK1/2r4P/1Q6_b_-_-_6_36?color=black
-- FEN : 1R6/p3kppp/2p1p3/3p4/4q3/5RK1/2r4P/1Q6 b - - 6 36
+- Échiquier : https://lichess.org/analysis/r3kb2/pp3p1p/4p3/3pP2P/qn1p1N2/1Q6/PPP1N3/1K4R1_b_q_-_3_24?color=black
+- FEN : r3kb2/pp3p1p/4p3/3pP2P/qn1p1N2/1Q6/PPP1N3/1K4R1 b q - 3 24
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
+### Position 10 : coup 27 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188233096984
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/r3kb2/pp3p1p/4p3/3pP2P/1P1q1N2/1Q6/1PP5/1K4R1_b_q_-_0_27?color=black
+- FEN : r3kb2/pp3p1p/4p3/3pP2P/1P1q1N2/1Q6/1PP5/1K4R1 b q - 0 27
+- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
+
+### Position 11 (révision d'une erreur d'il y a 3 jours) : coup 31 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188010984550
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/2N1r3/p6k/5p1p/8/6p1/1b3P2/1P1R2PP/2K1R3_b_-_-_0_31?color=black
+- FEN : 2N1r3/p6k/5p1p/8/6p1/1b3P2/1P1R2PP/2K1R3 b - - 0 31
+- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
+
+### Position 12 (révision d'une erreur d'il y a 7 jours) : coup 19 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/187687501748
+- Trait aux blancs : tu joues les blancs
+- Échiquier : https://lichess.org/analysis/3q1rk1/Q1p1R1pp/bp3p2/8/7B/8/PPP2PPP/RN4K1_w_-_-_1_19
+- FEN : 3q1rk1/Q1p1R1pp/bp3p2/8/7B/8/PPP2PPP/RN4K1 w - - 1 19
+- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
+
+### Position 13 (révision d'une erreur d'il y a 14 jours) : coup 14 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/187201040404
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/rn2kr2/pp3p2/4p2Q/q1bpP2b/4n2P/2P5/PP6/RNB1KBNR_b_KQq_-_2_14?color=black
+- FEN : rn2kr2/pp3p2/4p2Q/q1bpP2b/4n2P/2P5/PP6/RNB1KBNR b KQq - 2 14
+- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
+
+## Leçon du jour : L03 - Échecs, prises, menaces : ne pas laisser de cadeau
 (À annoncer APRÈS les positions : ce titre souffle le type d'erreur à chercher.)
-Choisie parce que : 6 erreur(s) décisive(s) récente(s) de type « pièce laissée en prise ». Détail de la leçon dans programme.md.
+Choisie parce que : 5 erreur(s) décisive(s) récente(s) de type « gain de matériel manqué ». Détail de la leçon dans programme.md.
 
 ## Pour aller plus loin
 - theorie.md : livret d'ouvertures (lignes classiques, idées, pièges) ; chaque rapport/partie-N.md indique où la partie quitte la théorie.
