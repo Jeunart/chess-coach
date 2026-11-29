@@ -1,6 +1,6 @@
 # Séance du 2026-11-29
 
-Généré le 2026-11-29 04:45 (heure de Zurich). Parties étudiées : celles du 2026-11-28.
+Généré le 2026-11-29 08:59 (heure de Zurich). Parties étudiées : celles du 2026-11-28.
 
 ## Contrôle des données
 - Parties importées au total : 1287 (blitz 395, bullet 52, daily 26, rapid 814)
