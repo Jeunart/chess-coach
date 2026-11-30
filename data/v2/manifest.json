@@ -1,14 +1,14 @@
 {
  "archives": 5,
  "total": {
-  "rapid": 832,
-  "blitz": 396,
+  "rapid": 840,
+  "blitz": 398,
   "bullet": 52,
   "daily": 26
  },
  "exclues": {},
- "genere": "2026-11-30T13:22:07+01:00",
- "analysees": 1316,
+ "genere": "2026-11-30T17:16:38+01:00",
+ "analysees": 1326,
  "echecs": [],
  "manquantes": -10
 }

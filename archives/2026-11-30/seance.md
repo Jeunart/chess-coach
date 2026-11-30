@@ -1,9 +1,9 @@
 # Séance du 2026-11-30
 
-Généré le 2026-11-30 13:22 (heure de Zurich). Parties étudiées : celles du 2026-11-29.
+Généré le 2026-11-30 17:16 (heure de Zurich). Parties étudiées : celles du 2026-11-29.
 
 ## Contrôle des données
-- Parties importées au total : 1306 (blitz 396, bullet 52, daily 26, rapid 832)
+- Parties importées au total : 1316 (blitz 398, bullet 52, daily 26, rapid 840)
 - Parties de la veille importées et analysées : 13
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
@@ -12,7 +12,7 @@ Généré le 2026-11-30 13:22 (heure de Zurich). Parties étudiées : celles du 
 - Résultats : 10 victoire(s), 1 nulle(s), 2 défaite(s)
 - Classement rapide : 613 -> 665
 - Classement blitz : 267 -> 267
-- Erreurs décisives par partie : 2.6 ce jour-là, 2.8 sur 30 jours
+- Erreurs décisives par partie : 2.6 ce jour-là, 2.7 sur 30 jours
 
 ## Parties de la veille (récit, sans les solutions)
 1. https://www.chess.com/game/live/188286185312
