@@ -1,33 +1,36 @@
-# Partie 5 du 2026-11-28
+# Partie 5 du 2026-11-29
 
-## Partie 5 : bullet - défaite par abandon
-- Lien : https://www.chess.com/game/live/188204638678
+## Partie 5 : rapide - nulle par répétition
+- Lien : https://www.chess.com/game/live/188305165338
 
-- Bullet (2 min + 1 s), tu jouais les blancs contre Dias_Onalbek (179) : défaite par abandon.
-- Ouverture : Caro Kann Defense.
-- Au coup 10, la position était légèrement meilleure pour toi.
+- Rapide (10 min), tu jouais les blancs contre rosillop (612) : nulle par répétition.
+- Ouverture : Scotch Game Schmidt Variation.
+- Au coup 10, la position était nettement meilleure pour toi.
+- Au coup 20, la position était perdante pour toi.
+- Au coup 30, la position était perdante pour toi.
 - 1 erreur décisive de ta part (perte d'au moins 2 pions).
+- L'adversaire t'a offert 2 occasions d'avantage ; tu en as saisi 1.
 - Théorie d'ouverture : Ouverture hors de mon livret : consulte l'ouverture dans theorie.md si elle y figure, sinon applique les 5 principes.
 
 ### Moment clé 5.1 (corrigé)
-- Partie : https://www.chess.com/game/live/188204638678 - coup 13, tu jouais les blancs
-- Ton coup : le roi fait le petit roque (O-O)
-- Meilleur coup : la dame blanche va de h3 en h4 (Qh4)
-- Perte mesurée : 6.1 pion(s) ; évaluation +0.1 avant, -6.0 après (profondeur 18)
-- Pourquoi : L'adversaire menaçait la dame blanche en h3 et ton coup n'a pas réglé cette menace : il la prend avec Bxh3.
-- Thème (étiquette automatique, approximative) : menace adverse ignorée
+- Partie : https://www.chess.com/game/live/188305165338 - coup 16, tu jouais les blancs
+- Ton coup : le roi blanc va de c1 en d2 (Kd2)
+- Meilleur coup : le pion blanc va de c2 en d3 et prend le cavalier noir (cxd3)
+- Perte mesurée : 6.5 pion(s) ; évaluation +1.7 avant, -4.8 après (profondeur 18)
+- Pourquoi : Tu pouvais gagner le cavalier noir en d3 : il n'était pas défendu.
+- Thème (étiquette automatique, approximative) : gain de matériel manqué
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. le fou noir va de c8 en h3 et prend la dame blanche (Bxh3) - prise de la dame blanche
-  2. le pion blanc va de g2 en h3 et prend le fou noir (gxh3) - prise du fou noir
-  3. la tour noire va de f8 en e8 (Rfe8)
-  4. la tour blanche va de a1 en e1 (Rae1)
+  1. le cavalier noir va de d3 en e1 et prend la tour blanche (Nxe1) - prise de la tour blanche ; le fou blanc en e8 est attaqué et n'est pas défendu
+  2. le fou blanc va de e8 en h5 (Bh5) - le cavalier noir en e1 est attaqué et n'est pas défendu
+  3. le cavalier noir va de e1 en g2 et prend le pion blanc (Nxg2) - prise du pion blanc
+  4. le fou blanc va de g7 en e5 (Be5)
 - Ligne conseillée par le moteur, coup par coup :
-  1. la dame blanche va de h3 en h4 (Qh4)
-  2. la tour noire va de f8 en e8 (échec) (Re8+)
-  3. le roi blanc va de e1 en f1 (Kf1)
-  4. le pion noir va de h7 en h6 (h6)
-  5. le pion blanc va de f2 en f3 (f3)
-- Autre option solide : la dame blanche va de h3 en g3 (Qg3) (évaluation +0.2)
-- Autre option solide : la dame blanche va de h3 en f3 (Qf3) (évaluation -0.3)
-- Temps restant sur ton horloge : 0:44 (moins d'une minute)
+  1. le pion blanc va de c2 en d3 et prend le cavalier noir (cxd3) - prise du cavalier noir
+  2. le fou noir va de d7 en e8 et prend le fou blanc (Bxe8) - prise du fou blanc
+  3. le fou blanc va de g7 en f6 (échec) (Bf6+)
+  4. le roi noir va de d8 en d7 (Kd7)
+  5. la tour blanche va de e1 en e7 (échec) (Re7+)
+- Autre option solide : le roi blanc va de c1 en b1 (Kb1) (évaluation -5.0)
+- Autre option solide : le roi blanc va de c1 en d2 (Kd2) (évaluation -5.3)
+- Temps restant sur ton horloge : 8:23
 

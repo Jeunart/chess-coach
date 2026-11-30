@@ -1,34 +1,57 @@
-# Partie 7 du 2026-11-28
+# Partie 7 du 2026-11-29
 
-## Partie 7 : bullet - défaite par abandon
-- Lien : https://www.chess.com/game/live/188209826744
+## Partie 7 : rapide - victoire par mat
+- Lien : https://www.chess.com/game/live/188306821108
 
-- Bullet (2 min + 1 s), tu jouais les blancs contre Abuzar199 (185) : défaite par abandon.
-- Ouverture : French Defense Normal Variation.
+- Rapide (10 min), tu jouais les blancs contre human_not_robot (615) : victoire par mat.
+- Ouverture : Scotch Game.
 - Au coup 10, la position était nettement meilleure pour toi.
-- 1 erreur décisive de ta part (perte d'au moins 2 pions).
-- L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 0.
-- Théorie d'ouverture : Ouverture hors de mon livret : consulte l'ouverture dans theorie.md si elle y figure, sinon applique les 5 principes.
+- Au coup 20, la position était gagnante pour toi.
+- 3 erreurs décisives de ta part (perte d'au moins 2 pions).
+- L'adversaire t'a offert 5 occasions d'avantage ; tu en as saisi 3.
+- Théorie d'ouverture : Au coup 4 des noirs, l'adversaire a joué f5 au lieu de Nf6 (coup du livret). Avant, la partie suivait la ligne « Principale » (Partie écossaise (Scotch)). Ligne complète et position finale : theorie.md.
 
 ### Moment clé 7.1 (corrigé)
-- Partie : https://www.chess.com/game/live/188209826744 - coup 12, tu jouais les blancs
-- Ton coup : le cavalier blanc va de f3 en g5 et prend le pion noir (Nxg5)
-- Meilleur coup : le cavalier blanc va de b1 en c3 (Nc3)
-- Perte mesurée : 3.5 pion(s) ; évaluation +2.4 avant, -1.1 après (profondeur 18)
-- Pourquoi : Après ton coup, la pièce que tu viens de déplacer (le cavalier blanc en g5) n'était pas défendu : l'adversaire la prend avec Rxg5.
-- Thème (étiquette automatique, approximative) : pièce laissée en prise
+- Partie : https://www.chess.com/game/live/188306821108 - coup 12, tu jouais les blancs
+- Ton coup : la dame blanche va de c3 en c5 (Qc5)
+- Meilleur coup : la dame blanche va de c3 en c6 et prend le pion noir (échec) (Qxc6+)
+- Perte mesurée : 2.7 pion(s) ; évaluation +3.4 avant, +0.7 après (profondeur 18)
+- Pourquoi : Pas de gain immédiat pour l'adversaire, mais après Qd5 (dans la suite du moteur) la dame blanche en c5 est attaquée et n'est pas défendue : ton coup te fait perdre du temps et de l'initiative.
+- Thème (étiquette automatique, approximative) : erreur positionnelle
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la tour noire va de g8 en g5 et prend le cavalier blanc (Rxg5) - prise du cavalier blanc
-  2. le cavalier blanc va de b1 en d2 (Nd2)
-  3. la tour noire va de g5 en e5 et prend le fou blanc (Rxe5) - prise du fou blanc
-  4. le pion blanc va de d4 en e5 et prend la tour noire (dxe5) - prise de la tour noire
+  1. la dame noire va de d8 en d5 (Qd5) - la dame blanche en c5 est attaquée et n'est pas défendue
+  2. la dame blanche va de c5 en d5 et prend la dame noire (Qxd5) - prise de la dame noire ; le fou noir en f5 est attaqué et n'est pas défendu
+  3. le pion noir va de c6 en d5 et prend la dame blanche (cxd5) - prise de la dame blanche
+  4. le roi fait le grand roque (O-O-O)
 - Ligne conseillée par le moteur, coup par coup :
-  1. le cavalier blanc va de b1 en c3 (Nc3)
-  2. le pion noir va de g5 en g4 (g4) - le cavalier blanc en f3 est attaqué par une pièce de moindre valeur
-  3. le cavalier blanc va de c3 en e4 (Ne4)
-  4. le fou noir va de f8 en e7 (Be7) - le cavalier blanc en f3 est attaqué par une pièce de moindre valeur
-  5. le cavalier blanc va de f3 en d2 (Nfd2)
-- Autre option solide : le cavalier blanc va de b1 en d2 (Nbd2) (évaluation +2.2)
-- Autre option solide : le pion blanc va de a2 en a4 (a4) (évaluation +2.2)
-- Temps restant sur ton horloge : 1:15
+  1. la dame blanche va de c3 en c6 et prend le pion noir (échec) (Qxc6+) - prise du pion noir
+  2. le fou noir va de f5 en d7 (Bd7) - la dame blanche en c6 est attaquée et n'est pas défendue
+  3. la dame blanche va de c6 en c4 (Qc4)
+  4. la dame noire va de d8 en e7 (échec) (Qe7+)
+  5. le fou blanc va de f1 en e2 (Be2)
+- Autre option solide : la dame blanche va de c3 en c4 (Qc4) (évaluation +1.5)
+- Autre option solide : la dame blanche va de c3 en d2 (Qd2) (évaluation +1.0)
+- Temps restant sur ton horloge : 8:58
+
+### Moment clé 7.2 (corrigé)
+- Partie : https://www.chess.com/game/live/188306821108 - coup 18, tu jouais les blancs
+- Ton coup : la dame blanche va de g7 en h8 et prend la tour noire (échec) (Qxh8+)
+- Meilleur coup : le fou blanc va de f1 en b5 (échec) (Bb5+)
+- Perte mesurée : 4.9 pion(s) ; évaluation mat en 3 pour toi avant, +5.1 après (profondeur 18)
+- Pourquoi : Tu avais un mat en 3 coups et ton coup l'a laissé passer.
+- Thème (étiquette automatique, approximative) : mat manqué
+- Ce qui se passe après ton coup (ligne du moteur) :
+  1. le roi noir va de e8 en f7 (Kf7) - la dame blanche en h8 est attaquée et n'est pas défendue ; la tour blanche en h1 est attaquée et n'est pas défendue ; la tour blanche en d1 est attaquée par une pièce de moindre valeur
+  2. la tour blanche va de d1 en d7 (échec) (Rd7+) - la tour noire en a8 est attaquée et n'est pas défendue ; le cavalier noir en f2 est attaqué et n'est pas défendu
+  3. la dame noire va de e6 en d7 et prend la tour blanche (Qxd7) - prise de la tour blanche ; la dame blanche en h8 est attaquée et n'est pas défendue ; la tour blanche en h1 est attaquée et n'est pas défendue
+  4. la dame blanche va de h8 en f6 (échec) (Qf6+) - le cavalier noir en f2 est attaqué et n'est pas défendu
+- Ligne conseillée par le moteur, coup par coup :
+  1. le fou blanc va de f1 en b5 (échec) (Bb5+) - la tour noire en h8 est attaquée et n'est pas défendue ; le cavalier noir en f2 est attaqué et n'est pas défendu
+  2. le pion noir va de c7 en c6 (c6) - le fou blanc en b5 est attaqué et n'est pas défendu ; la tour blanche en h1 est attaquée par une pièce de moindre valeur ; la tour blanche en d1 est attaquée par une pièce de moindre valeur
+  3. le fou blanc va de b5 en c6 et prend le pion noir (échec) (Bxc6+) - prise du pion noir ; la tour noire en h8 est attaquée et n'est pas défendue ; la tour noire en a8 est attaquée et n'est pas défendue ; le cavalier noir en f2 est attaqué et n'est pas défendu
+  4. la dame noire va de e6 en d7 (Qd7) - la dame blanche en g7 est attaquée et n'est pas défendue ; le fou blanc en c6 est attaqué et n'est pas défendu ; la tour blanche en h1 est attaquée par une pièce de moindre valeur ; la tour blanche en d1 est attaquée par une pièce de moindre valeur
+  5. la dame blanche va de g7 en e7 (échec et mat) (Qe7#) - la tour noire en a8 est attaquée et n'est pas défendue ; la dame noire en d7 est attaquée par une pièce de moindre valeur ; le cavalier noir en f2 est attaqué et n'est pas défendu
+- Autre option solide : le fou blanc va de f1 en c4 (Bc4) (évaluation mat en 6 pour toi)
+- Autre option solide : le fou blanc va de h4 en f2 et prend le cavalier noir (Bxf2) (évaluation +8.0)
+- Temps restant sur ton horloge : 7:41
 

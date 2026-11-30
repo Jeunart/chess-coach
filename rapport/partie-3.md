@@ -1,14 +1,15 @@
-# Partie 3 du 2026-11-28
+# Partie 3 du 2026-11-29
 
-## Partie 3 : rapide - victoire par abandon de l'adversaire
-- Lien : https://www.chess.com/game/live/188200465660
+## Partie 3 : rapide - victoire par mat
+- Lien : https://www.chess.com/game/live/188287424682
 
-- Rapide (10 min), tu jouais les blancs contre bhadresh0412 (567) : victoire par abandon de l'adversaire.
-- Ouverture : Philidor Defense.
+- Rapide (10 min), tu jouais les blancs contre Ritvikmaddela (598) : victoire par mat.
+- Ouverture : French Defense Normal.
 - Au coup 10, la position était gagnante pour toi.
-- Au coup 20, la position était gagnante pour toi.
 - Aucune erreur décisive : partie propre.
-- Théorie d'ouverture : Au coup 3 des blancs, tu as joué d4 au lieu de Bc4 (coup du livret). Avant, la partie suivait la ligne « Piège : Legal » (Partie italienne et Deux cavaliers). Ligne complète et position finale : theorie.md.
+- L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 1.
+- Théorie d'ouverture : Ouverture hors de mon livret : consulte l'ouverture dans theorie.md si elle y figure, sinon applique les 5 principes.
+- Coups réussis : coup 17 (Qxb7)
 
 Aucun moment clé à corriger dans cette partie.
 

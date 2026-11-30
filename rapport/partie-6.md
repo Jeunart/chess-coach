@@ -1,34 +1,35 @@
-# Partie 6 du 2026-11-28
+# Partie 6 du 2026-11-29
 
-## Partie 6 : bullet - défaite par abandon
-- Lien : https://www.chess.com/game/live/188205946820
+## Partie 6 : rapide - victoire par abandon de l'adversaire
+- Lien : https://www.chess.com/game/live/188305888494
 
-- Bullet (2 min + 1 s), tu jouais les noirs contre poojithdevadiga1 (247) : défaite par abandon.
-- Ouverture : Caro Kann Defense Exchange Variation.
-- Au coup 10, la position était à peu près égale.
+- Rapide (10 min), tu jouais les noirs contre bulvakas123 (609) : victoire par abandon de l'adversaire.
+- Ouverture : Caro Kann Defense Two Knights.
+- Au coup 10, la position était nettement meilleure pour toi.
+- Au coup 20, la position était gagnante pour toi.
 - 2 erreurs décisives de ta part (perte d'au moins 2 pions).
-- L'adversaire t'a offert 1 occasion d'avantage ; tu en as saisi 0.
+- L'adversaire t'a offert 4 occasions d'avantage ; tu en as saisi 3.
 - Théorie d'ouverture : Ouverture hors de mon livret : consulte l'ouverture dans theorie.md si elle y figure, sinon applique les 5 principes.
 
 ### Moment clé 6.1 (corrigé)
-- Partie : https://www.chess.com/game/live/188205946820 - coup 11, tu jouais les noirs
-- Ton coup : le pion noir va de a7 en a5 (a5)
-- Meilleur coup : le fou noir va de c6 en a4 et prend le cavalier blanc (Bxa4)
-- Perte mesurée : 5.6 pion(s) ; évaluation +5.1 avant, -0.5 après (profondeur 18)
-- Pourquoi : Tu pouvais gagner le cavalier blanc en a4 : il n'était pas défendu.
-- Thème (étiquette automatique, approximative) : gain de matériel manqué
+- Partie : https://www.chess.com/game/live/188305888494 - coup 14, tu jouais les noirs
+- Ton coup : le pion noir va de c6 en c5 (c5)
+- Meilleur coup : le pion noir va de d5 en d4 (d4)
+- Perte mesurée : 3.6 pion(s) ; évaluation +3.7 avant, +0.1 après (profondeur 18)
+- Pourquoi : Pas de gain immédiat pour l'adversaire, mais après a3 (dans la suite du moteur) le fou noir en b4 est attaqué par une pièce de moindre valeur : ton coup te fait perdre du temps et de l'initiative.
+- Thème (étiquette automatique, approximative) : erreur positionnelle
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. le cavalier blanc va de a4 en b6 et prend le fou noir (Nxb6) - prise du fou noir ; la tour noire en a8 est attaquée par une pièce de moindre valeur
-  2. la dame noire va de d8 en b6 et prend le cavalier blanc (Qxb6) - prise du cavalier blanc
-  3. la tour blanche va de a1 en b1 (Rb1)
-  4. le pion noir va de a5 en b4 et prend le pion blanc (axb4) - prise du pion blanc
+  1. le pion blanc va de a2 en a3 (a3) - le fou noir en b4 est attaqué par une pièce de moindre valeur
+  2. le fou noir va de b4 en c3 et prend le cavalier blanc (Bxc3) - prise du cavalier blanc ; la dame blanche en d2 est attaquée par une pièce de moindre valeur
+  3. le pion blanc va de b2 en c3 et prend le fou noir (bxc3) - prise du fou noir
+  4. le pion noir va de b7 en b6 (b6)
 - Ligne conseillée par le moteur, coup par coup :
-  1. le fou noir va de c6 en a4 et prend le cavalier blanc (Bxa4) - prise du cavalier blanc
-  2. le fou blanc va de c1 en g5 (Bg5) - la dame noire en d8 est attaquée par une pièce de moindre valeur
-  3. le cavalier noir va de g8 en e7 (Ne7)
-  4. le cavalier blanc va de f3 en e5 (Ne5)
-  5. le roi fait le petit roque (O-O)
-- Autre option solide : le cavalier noir va de g8 en e7 (Ne7) (évaluation +0.5)
-- Autre option solide : le fou noir va de b6 en c7 (Bc7) (évaluation +0.4)
-- Temps restant sur ton horloge : 1:35
+  1. le pion noir va de d5 en d4 (d4) - le fou blanc en e3 est attaqué par une pièce de moindre valeur ; le cavalier blanc en c3 est attaqué par une pièce de moindre valeur
+  2. le fou blanc va de e3 en f2 (Bf2)
+  3. le pion noir va de d4 en c3 et prend le cavalier blanc (dxc3) - prise du cavalier blanc ; la dame blanche en d2 est attaquée par une pièce de moindre valeur
+  4. le pion blanc va de b2 en c3 et prend le pion noir (bxc3) - prise du pion noir ; le fou noir en b4 est attaqué et n'est pas défendu
+  5. le fou noir va de b4 en a5 (Ba5)
+- Autre option solide : le fou noir va de b4 en a5 (Ba5) (évaluation +1.0)
+- Autre option solide : le roi fait le petit roque (O-O) (évaluation +1.0)
+- Temps restant sur ton horloge : 7:10
 
