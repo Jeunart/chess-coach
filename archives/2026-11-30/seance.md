@@ -1,9 +1,9 @@
 # Séance du 2026-11-30
 
-Généré le 2026-11-30 10:06 (heure de Zurich). Parties étudiées : celles du 2026-11-29.
+Généré le 2026-11-30 13:22 (heure de Zurich). Parties étudiées : celles du 2026-11-29.
 
 ## Contrôle des données
-- Parties importées au total : 1300 (blitz 396, bullet 52, daily 26, rapid 826)
+- Parties importées au total : 1306 (blitz 396, bullet 52, daily 26, rapid 832)
 - Parties de la veille importées et analysées : 13
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
