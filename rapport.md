@@ -1,10 +1,10 @@
 # Rapport du 2026-12-02 : vue d'ensemble
 
-Généré le 2026-12-02 19:14 (heure de Zurich). Parties du 2026-12-01.
+Généré le 2026-12-02 23:08 (heure de Zurich). Parties du 2026-12-01.
 Chaque partie a son fichier détaillé (récit, moments clés, solutions). Lis seulement celui de la partie demandée.
 
 ## Contrôle des données
-- Parties importées au total : 1337 (blitz 398, bullet 52, daily 26, rapid 861)
+- Parties importées au total : 1340 (blitz 398, bullet 52, daily 26, rapid 864)
 - Parties de la veille importées et analysées : 9
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
