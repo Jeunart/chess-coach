@@ -217,13 +217,13 @@ Le coach explique ces faits avec ses mots, sans rien recalculer.
   - théorie : Ouverture hors de mon livret : consulte l'ouverture dans theorie.md si elle y figure, sinon applique les 5 principes.
 
 ## Rapides 10 et 15 min : tendance sur 30 jours
-- 358 parties, 52 % de victoires, 2.7 erreur(s) décisive(s) par partie, classement 453 -> 701
-- Types d'erreurs : erreur positionnelle 38 %, pièce laissée en prise 27 %, menace adverse ignorée 10 %, gain de matériel manqué 8 %
-- Phase des erreurs : milieu 562, ouverture 216, finale 197
-- Erreurs décisives avec moins d'une minute à l'horloge : 23 sur 975
-- Parties non gagnées avec au moins 3 pions d'avantage : 104 sur 358
-- Ouvertures les plus jouées avec les blancs : Scotch Game (28V/3N/22D) ; Scandinavian Defense Mieses Kotrc Variation (9V/0N/6D)
-- Ouvertures les plus jouées avec les noirs : Caro Kann Defense (32V/2N/31D) ; Caro Kann Defense Exchange Variation (12V/1N/5D)
+- 365 parties, 52 % de victoires, 2.8 erreur(s) décisive(s) par partie, classement 453 -> 710
+- Types d'erreurs : erreur positionnelle 37 %, pièce laissée en prise 27 %, menace adverse ignorée 10 %, gain de matériel manqué 8 %
+- Phase des erreurs : milieu 584, ouverture 227, finale 198
+- Erreurs décisives avec moins d'une minute à l'horloge : 23 sur 1009
+- Parties non gagnées avec au moins 3 pions d'avantage : 106 sur 365
+- Ouvertures les plus jouées avec les blancs : Scotch Game (28V/3N/22D) ; Kings Pawn Opening Kings Knight (8V/1N/7D)
+- Ouvertures les plus jouées avec les noirs : Caro Kann Defense (32V/2N/31D) ; Caro Kann Defense Exchange Variation (13V/1N/5D)
 
 ## Axes de progression proposés (calculés, à reformuler par le coach)
 1. Erreur positionnelle - Dans le calme, choisis un plan simple (développer, roquer, activer la dernière pièce) et vérifie que ton coup ne gêne pas tes pièces.
