@@ -156,12 +156,12 @@ Le coach explique ces faits avec ses mots, sans rien recalculer.
   - cadeaux de l'adversaire saisis : 2 sur 3
 
 ## Rapides 10 et 15 min : tendance sur 30 jours
-- 364 parties, 52 % de victoires, 2.7 erreur(s) décisive(s) par partie, classement 461 -> 709
+- 359 parties, 52 % de victoires, 2.7 erreur(s) décisive(s) par partie, classement 454 -> 709
 - Types d'erreurs : erreur positionnelle 37 %, pièce laissée en prise 27 %, menace adverse ignorée 10 %, gain de matériel manqué 8 %
-- Phase des erreurs : milieu 574, ouverture 216, finale 189
-- Erreurs décisives avec moins d'une minute à l'horloge : 24 sur 979
-- Parties non gagnées avec au moins 3 pions d'avantage : 106 sur 364
-- Ouvertures les plus jouées avec les blancs : Scotch Game (29V/3N/23D) ; Kings Pawn Opening Kings Knight (8V/1N/7D)
+- Phase des erreurs : milieu 558, ouverture 209, finale 188
+- Erreurs décisives avec moins d'une minute à l'horloge : 24 sur 955
+- Parties non gagnées avec au moins 3 pions d'avantage : 102 sur 359
+- Ouvertures les plus jouées avec les blancs : Scotch Game (28V/3N/23D) ; Kings Pawn Opening Kings Knight (8V/1N/6D)
 - Ouvertures les plus jouées avec les noirs : Caro Kann Defense (34V/2N/31D) ; Caro Kann Defense Exchange Variation (13V/1N/5D)
 
 ## Axes de progression proposés (calculés, à reformuler par le coach)

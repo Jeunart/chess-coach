@@ -1,11 +1,12 @@
-# Rapport du 2026-12-06 : vue d'ensemble
+# Rapport du 2026-12-07 : vue d'ensemble
 
-Généré le 2026-12-06 14:59 (heure de Zurich). Parties du 2026-12-05.
+Généré le 2026-12-07 05:17 (heure de Zurich). Parties du 2026-12-05.
 Chaque partie a son fichier détaillé (récit, moments clés, solutions). Lis seulement celui de la partie demandée.
 
 ## Contrôle des données
-- Parties importées au total : 1411 (blitz 402, bullet 52, daily 26, rapid 931)
+- Parties importées au total : 1413 (blitz 402, bullet 52, daily 26, rapid 933)
 - Parties de la veille importées et analysées : 29
+- ⚠ ANALYSE INCOMPLÈTE : 2 partie(s) en échec (188885417496, 188904029112). Ne pas présenter ce rapport comme complet.
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Parties
