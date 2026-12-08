@@ -1,27 +1,27 @@
 # Profil durable de l'élève
 
-Mis à jour le 2026-12-07. Toutes cadences (bullet, blitz, rapide, par correspondance).
+Mis à jour le 2026-12-08. Toutes cadences (bullet, blitz, rapide, par correspondance).
 
 ## Par cadence
-- Rapide : 931 parties, 50 % de victoires, classement actuel 709 (il y a 30 jours : 478)
-- Blitz : 402 parties, 48 % de victoires, classement actuel 283 (il y a 30 jours : 224)
-- Bullet : 52 parties, 44 % de victoires, classement actuel 137 (il y a 30 jours : 113)
+- Rapide : 931 parties, 50 % de victoires, classement actuel 709 (il y a 30 jours : 502)
+- Blitz : 402 parties, 48 % de victoires, classement actuel 283 (il y a 30 jours : 213)
+- Bullet : 52 parties, 44 % de victoires, classement actuel 137 (il y a 30 jours : 128)
 - Par correspondance : 36 parties, 50 % de victoires, classement actuel 588 (il y a 30 jours : 611)
 
 ## Erreurs décisives par partie (perte d'au moins 2 pions, position pas déjà perdue)
-- 7 derniers jours : 2.7 (92 parties)
-- 30 derniers jours : 2.7 (457 parties)
-- 90 derniers jours : 3.0 (1229 parties)
+- 7 derniers jours : 2.7 (83 parties)
+- 30 derniers jours : 2.7 (437 parties)
+- 90 derniers jours : 3.0 (1214 parties)
 - Tendance : 2.7 sur 30 jours contre 2.9 sur les 30 jours précédents (en baisse)
 
 ## Types d'erreurs décisives (30 derniers jours / total)
-- erreur positionnelle : 449 / 1451 (étiquettes automatiques, approximatives)
-- pièce laissée en prise : 333 / 1247 (étiquettes automatiques, approximatives)
-- menace adverse ignorée : 135 / 488 (étiquettes automatiques, approximatives)
-- gain de matériel manqué : 109 / 458 (étiquettes automatiques, approximatives)
-- mat manqué : 84 / 318 (étiquettes automatiques, approximatives)
-- fourchette subie : 77 / 285 (étiquettes automatiques, approximatives)
-- mat subi : 33 / 132 (étiquettes automatiques, approximatives)
+- erreur positionnelle : 438 / 1451 (étiquettes automatiques, approximatives)
+- pièce laissée en prise : 314 / 1247 (étiquettes automatiques, approximatives)
+- menace adverse ignorée : 123 / 488 (étiquettes automatiques, approximatives)
+- gain de matériel manqué : 103 / 458 (étiquettes automatiques, approximatives)
+- mat manqué : 81 / 318 (étiquettes automatiques, approximatives)
+- fourchette subie : 73 / 285 (étiquettes automatiques, approximatives)
+- mat subi : 31 / 132 (étiquettes automatiques, approximatives)
 
 ## Phase de la partie
 - milieu : 2416
