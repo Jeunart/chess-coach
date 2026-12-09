@@ -1,13 +1,13 @@
 # Séance du 2026-12-09
 
-Généré le 2026-12-09 16:32 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-09 19:30 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
 ⚠ Aucune partie le 2026-12-08 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
-- Parties importées au total : 1466 (blitz 406, bullet 52, daily 26, rapid 982)
+- Parties importées au total : 1470 (blitz 407, bullet 52, daily 26, rapid 985)
 - Parties de la veille importées et analysées : 29
-- ⚠ ANALYSE INCOMPLÈTE : 55 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
+- ⚠ ANALYSE INCOMPLÈTE : 59 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Bilan
