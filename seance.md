@@ -1,13 +1,13 @@
-# Séance du 2026-12-08
+# Séance du 2026-12-09
 
-Généré le 2026-12-08 17:00 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-09 08:41 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-07 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-08 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
-- Parties importées au total : 1437 (blitz 402, bullet 52, daily 26, rapid 957)
+- Parties importées au total : 1443 (blitz 402, bullet 52, daily 26, rapid 963)
 - Parties de la veille importées et analysées : 29
-- ⚠ ANALYSE INCOMPLÈTE : 26 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
+- ⚠ ANALYSE INCOMPLÈTE : 32 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Bilan
@@ -341,25 +341,25 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 3 jours) : coup 28 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188710595174
+### Position 17 (révision d'une erreur d'il y a 3 jours) : coup 43 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188802064322
+- Trait aux blancs : tu joues les blancs
+- Échiquier : https://lichess.org/analysis/r4r2/1p3qp1/1P1bk2p/1Q1Rp3/4R3/8/6PP/6K1_w_-_-_3_43
+- FEN : r4r2/1p3qp1/1P1bk2p/1Q1Rp3/4R3/8/6PP/6K1 w - - 3 43
+- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
+
+### Position 18 (révision d'une erreur d'il y a 7 jours) : coup 32 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188449935386
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/k2r4/pp3p2/8/5Q2/8/P6r/1P1q1P2/2R2RK1_b_-_-_0_28?color=black
-- FEN : k2r4/pp3p2/8/5Q2/8/P6r/1P1q1P2/2R2RK1 b - - 0 28
+- Échiquier : https://lichess.org/analysis/6k1/6pp/p1p5/2Qbp3/1P6/P3N1PP/7K/3r4_b_-_-_1_32?color=black
+- FEN : 6k1/6pp/p1p5/2Qbp3/1P6/P3N1PP/7K/3r4 b - - 1 32
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 18 (révision d'une erreur d'il y a 7 jours) : coup 21 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188370212704
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r4rk1/pp4p1/2p1Rb1p/8/2Q5/2N3P1/P1P2P1P/q5K1_w_-_-_0_21
-- FEN : r4rk1/pp4p1/2p1Rb1p/8/2Q5/2N3P1/P1P2P1P/q5K1 w - - 0 21
-- Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
-
-### Position 19 (révision d'une erreur d'il y a 14 jours) : coup 24 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/187855940228
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/3Rr1k1/pp3ppp/2p2b2/4q3/NQ6/8/PPP2PPP/6K1_w_-_-_1_24
-- FEN : 3Rr1k1/pp3ppp/2p2b2/4q3/NQ6/8/PPP2PPP/6K1 w - - 1 24
+### Position 19 (révision d'une erreur d'il y a 14 jours) : coup 28 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/187901577916
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/5rk1/pp3ppp/8/8/3R1P2/2PQ1K1P/Pq6/R7_b_-_-_2_28?color=black
+- FEN : 5rk1/pp3ppp/8/8/3R1P2/2PQ1K1P/Pq6/R7 b - - 2 28
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
