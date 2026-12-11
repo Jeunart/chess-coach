@@ -1,13 +1,13 @@
-# Séance du 2026-12-10
+# Séance du 2026-12-11
 
-Généré le 2026-12-10 21:20 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-11 13:02 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-09 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-10 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
-- Parties importées au total : 1493 (blitz 412, bullet 52, daily 26, rapid 1003)
+- Parties importées au total : 1498 (blitz 412, bullet 52, daily 26, rapid 1008)
 - Parties de la veille importées et analysées : 29
-- ⚠ ANALYSE INCOMPLÈTE : 82 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
+- ⚠ ANALYSE INCOMPLÈTE : 87 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Bilan
@@ -15,7 +15,7 @@ Généré le 2026-12-10 21:20 (heure de Zurich). Parties étudiées : celles du 
 - Résultats : 17 victoire(s), 0 nulle(s), 12 défaite(s)
 - Classement rapide : 668 -> 709
 - Classement blitz : 267 -> 283
-- Erreurs décisives par partie : 2.5 ce jour-là, 2.7 sur 30 jours
+- Erreurs décisives par partie : 2.5 ce jour-là, 2.6 sur 30 jours
 
 ## Parties de la veille (récit, sans les solutions)
 1. https://www.chess.com/game/live/188772941338
@@ -341,18 +341,18 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 7 jours) : coup 16 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188545037674
+### Position 17 (révision d'une erreur d'il y a 7 jours) : coup 26 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188656991406
 - Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r2k1b1r/2qbpQpp/p7/3B2B1/1p1pP1n1/3P4/PPP2PPP/R4RK1_w_-_-_1_16
-- FEN : r2k1b1r/2qbpQpp/p7/3B2B1/1p1pP1n1/3P4/PPP2PPP/R4RK1 w - - 1 16
+- Échiquier : https://lichess.org/analysis/5r2/pb2nP1p/1p2N1pk/8/2B5/6Pq/PPP4P/3RR1K1_w_-_-_3_26
+- FEN : 5r2/pb2nP1p/1p2N1pk/8/2B5/6Pq/PPP4P/3RR1K1 w - - 3 26
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 18 (révision d'une erreur d'il y a 14 jours) : coup 31 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188010984550
+### Position 18 (révision d'une erreur d'il y a 14 jours) : coup 9 d'une partie en blitz
+- Partie : https://www.chess.com/game/live/188084119718
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/2N1r3/p6k/5p1p/8/6p1/1b3P2/1P1R2PP/2K1R3_b_-_-_0_31?color=black
-- FEN : 2N1r3/p6k/5p1p/8/6p1/1b3P2/1P1R2PP/2K1R3 b - - 0 31
+- Échiquier : https://lichess.org/analysis/rn1qk1nr/pp3ppp/6b1/2bpPP2/8/2N5/PPP4P/R1BQKBNR_b_KQkq_-_0_9?color=black
+- FEN : rn1qk1nr/pp3ppp/6b1/2bpPP2/8/2N5/PPP4P/R1BQKBNR b KQkq - 0 9
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
