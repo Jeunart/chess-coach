@@ -1,8 +1,8 @@
-# Séance du 2026-12-11
+# Séance du 2026-12-12
 
-Généré le 2026-12-11 22:30 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-12 13:19 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-10 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-11 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
 - Parties importées au total : 1505 (blitz 412, bullet 52, daily 26, rapid 1015)
@@ -341,18 +341,18 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 7 jours) : coup 26 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188656991406
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/5r2/pb2nP1p/1p2N1pk/8/2B5/6Pq/PPP4P/3RR1K1_w_-_-_3_26
-- FEN : 5r2/pb2nP1p/1p2N1pk/8/2B5/6Pq/PPP4P/3RR1K1 w - - 3 26
+### Position 17 (révision d'une erreur d'il y a 7 jours) : coup 28 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188710595174
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/k2r4/pp3p2/8/5Q2/8/P6r/1P1q1P2/2R2RK1_b_-_-_0_28?color=black
+- FEN : k2r4/pp3p2/8/5Q2/8/P6r/1P1q1P2/2R2RK1 b - - 0 28
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 18 (révision d'une erreur d'il y a 14 jours) : coup 9 d'une partie en blitz
-- Partie : https://www.chess.com/game/live/188084119718
+### Position 18 (révision d'une erreur d'il y a 14 jours) : coup 34 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188137038412
 - Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/rn1qk1nr/pp3ppp/6b1/2bpPP2/8/2N5/PPP4P/R1BQKBNR_b_KQkq_-_0_9?color=black
-- FEN : rn1qk1nr/pp3ppp/6b1/2bpPP2/8/2N5/PPP4P/R1BQKBNR b KQkq - 0 9
+- Échiquier : https://lichess.org/analysis/6k1/pp4pp/2p1rp2/2P5/1P6/8/P5P1/4R1K1_b_-_-_1_34?color=black
+- FEN : 6k1/pp4pp/2p1rp2/2P5/1P6/8/P5P1/4R1K1 b - - 1 34
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
