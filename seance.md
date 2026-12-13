@@ -1,8 +1,8 @@
-# Séance du 2026-12-12
+# Séance du 2026-12-13
 
-Généré le 2026-12-12 21:13 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-13 10:59 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-11 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-12 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
 - Parties importées au total : 1506 (blitz 412, bullet 52, daily 26, rapid 1016)
@@ -341,18 +341,18 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 7 jours) : coup 28 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188710595174
-- Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/k2r4/pp3p2/8/5Q2/8/P6r/1P1q1P2/2R2RK1_b_-_-_0_28?color=black
-- FEN : k2r4/pp3p2/8/5Q2/8/P6r/1P1q1P2/2R2RK1 b - - 0 28
+### Position 17 (révision d'une erreur d'il y a 7 jours) : coup 43 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188802064322
+- Trait aux blancs : tu joues les blancs
+- Échiquier : https://lichess.org/analysis/r4r2/1p3qp1/1P1bk2p/1Q1Rp3/4R3/8/6PP/6K1_w_-_-_3_43
+- FEN : r4r2/1p3qp1/1P1bk2p/1Q1Rp3/4R3/8/6PP/6K1 w - - 3 43
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 18 (révision d'une erreur d'il y a 14 jours) : coup 34 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188137038412
-- Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/6k1/pp4pp/2p1rp2/2P5/1P6/8/P5P1/4R1K1_b_-_-_1_34?color=black
-- FEN : 6k1/pp4pp/2p1rp2/2P5/1P6/8/P5P1/4R1K1 b - - 1 34
+### Position 18 (révision d'une erreur d'il y a 14 jours) : coup 8 d'une partie en blitz
+- Partie : https://www.chess.com/game/live/188198895870
+- Trait aux blancs : tu joues les blancs
+- Échiquier : https://lichess.org/analysis/rnb1kbnr/pp3ppp/2p5/1B1q4/3N4/2N5/PPP2PPP/R1BQK2R_w_KQkq_-_0_8
+- FEN : rnb1kbnr/pp3ppp/2p5/1B1q4/3N4/2N5/PPP2PPP/R1BQK2R w KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
