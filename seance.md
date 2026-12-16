@@ -1,8 +1,8 @@
-# Séance du 2026-12-15
+# Séance du 2026-12-16
 
-Généré le 2026-12-15 23:11 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-16 01:48 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-14 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-15 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
 - Parties importées au total : 1515 (blitz 413, bullet 52, daily 26, rapid 1024)
@@ -15,7 +15,7 @@ Généré le 2026-12-15 23:11 (heure de Zurich). Parties étudiées : celles du 
 - Résultats : 17 victoire(s), 0 nulle(s), 12 défaite(s)
 - Classement rapide : 668 -> 709
 - Classement blitz : 267 -> 283
-- Erreurs décisives par partie : 2.5 ce jour-là, 2.6 sur 30 jours
+- Erreurs décisives par partie : 2.5 ce jour-là, 2.7 sur 30 jours
 
 ## Parties de la veille (récit, sans les solutions)
 1. https://www.chess.com/game/live/188772941338
@@ -341,11 +341,11 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 14 jours) : coup 21 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188370212704
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r4rk1/pp4p1/2p1Rb1p/8/2Q5/2N3P1/P1P2P1P/q5K1_w_-_-_0_21
-- FEN : r4rk1/pp4p1/2p1Rb1p/8/2Q5/2N3P1/P1P2P1P/q5K1 w - - 0 21
+### Position 17 (révision d'une erreur d'il y a 14 jours) : coup 32 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188449935386
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/6k1/6pp/p1p5/2Qbp3/1P6/P3N1PP/7K/3r4_b_-_-_1_32?color=black
+- FEN : 6k1/6pp/p1p5/2Qbp3/1P6/P3N1PP/7K/3r4 b - - 1 32
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?

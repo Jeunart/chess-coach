@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-15
+# Corrigés de la séance du 2026-12-16
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,24 +347,20 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188370212704 - coup 21, tu jouais les blancs
-- Ton coup : le roi blanc va de g1 en g2 (Kg2)
-- Meilleur coup : la tour blanche va de e6 en e1 (échec) (Re1+)
-- Perte mesurée : 10.3 pion(s) ; évaluation +3.5 avant, -6.8 après (profondeur 18)
-- Pourquoi : Après ton coup, l'adversaire gagne le cavalier blanc en c3 avec Qxc3 (échange défavorable pour toi).
-- Thème (étiquette automatique, approximative) : pièce laissée en prise
+- Partie : https://www.chess.com/game/live/188449935386 - coup 32, tu jouais les noirs
+- Ton coup : la tour noire va de d1 en d2 (échec) (Rd2+)
+- Meilleur coup : la tour noire va de d1 en h1 (échec et mat) (Rh1#)
+- Perte mesurée : 14.0 pion(s) ; évaluation mat en 1 pour toi avant, -4.0 après (profondeur 18)
+- Pourquoi : Tu avais un mat en 1 coup et ton coup l'a laissé passer.
+- Thème (étiquette automatique, approximative) : mat manqué
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la dame noire va de a1 en c3 et prend le cavalier blanc (Qxc3) - prise du cavalier blanc ; la dame blanche en c4 est attaquée et n'est pas défendue
-  2. la tour blanche va de e6 en c6 et prend le pion noir (échec) (Rxc6+) - prise du pion noir
-  3. la dame noire va de c3 en c4 et prend la dame blanche (Qxc4) - prise de la dame blanche ; la tour blanche en c6 est attaquée et n'est pas défendue
-  4. la tour blanche va de c6 en c4 et prend la dame noire (Rxc4) - prise de la dame noire
+  1. le roi blanc va de h2 en g1 (Kg1)
+  2. le pion noir va de h7 en h6 (h6)
+  3. la dame blanche va de c5 en c3 (Qc3) - la tour noire en d2 est attaquée et n'est pas défendue
+  4. la tour noire va de d2 en a2 (Ra2)
 - Ligne conseillée par le moteur, coup par coup :
-  1. la tour blanche va de e6 en e1 (échec) (Re1+) - la dame noire en a1 est attaquée et n'est pas défendue
-  2. le roi noir va de g8 en h8 (Kh8) - la tour blanche en e1 est attaquée et n'est pas défendue
-  3. la tour blanche va de e1 en a1 et prend la dame noire (Rxa1) - prise de la dame noire
-  4. la tour noire va de a8 en e8 (Rae8)
-  5. le roi blanc va de g1 en g2 (Kg2)
-- Autre option solide : le cavalier blanc va de c3 en b1 (Nb1) (évaluation -6.3)
-- Autre option solide : le roi blanc va de g1 en g2 (Kg2) (évaluation -7.0)
-- Temps restant sur ton horloge : 6:43
+  1. la tour noire va de d1 en h1 (échec et mat) (Rh1#)
+- Autre option solide : la tour noire va de d1 en d2 (échec) (Rd2+) (évaluation -4.3)
+- Autre option solide : la tour noire va de d1 en d4 (Rd4) (évaluation -4.7)
+- Temps restant sur ton horloge : 3:37
 
