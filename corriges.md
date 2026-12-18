@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-17
+# Corrigés de la séance du 2026-12-18
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,21 +347,21 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188545037674 - coup 16, tu jouais les blancs
-- Ton coup : le fou blanc va de d5 en a8 et prend la tour noire (Bxa8)
-- Meilleur coup : le fou blanc va de g5 en f4 (Bf4)
-- Perte mesurée : 13.0 pion(s) ; évaluation +3.0 avant, mat en 1 pour l'adversaire après (profondeur 18)
+- Partie : https://www.chess.com/game/live/188656991406 - coup 26, tu jouais les blancs
+- Ton coup : le cavalier blanc va de e6 en f8 et prend la tour noire (Nxf8)
+- Meilleur coup : le fou blanc va de c4 en f1 (Bf1)
+- Perte mesurée : 10.0 pion(s) ; évaluation +0.0 avant, mat en 1 pour l'adversaire après (profondeur 18)
 - Pourquoi : Après ton coup, l'adversaire avait un mat en 1 coup.
 - Thème (étiquette automatique, approximative) : mat subi
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la dame noire va de c7 en h2 et prend le pion blanc (échec et mat) (Qxh2#) - prise du pion blanc
+  1. la dame noire va de h3 en g2 (échec et mat) (Qg2#)
 - Ligne conseillée par le moteur, coup par coup :
-  1. le fou blanc va de g5 en f4 (Bf4) - la tour noire en a8 est attaquée et n'est pas défendue ; la dame noire en c7 est attaquée par une pièce de moindre valeur
-  2. la dame noire va de c7 en a7 (Qa7)
-  3. le fou blanc va de d5 en a8 et prend la tour noire (Bxa8) - prise de la tour noire
-  4. le pion noir va de g7 en g5 (g5) - le fou blanc en a8 est attaqué et n'est pas défendu ; le fou blanc en f4 est attaqué par une pièce de moindre valeur
-  5. le fou blanc va de f4 en g5 et prend le pion noir (Bxg5) - prise du pion noir
-- Autre option solide : le pion blanc va de e4 en e5 (e5) (évaluation -1.4)
-- Autre option solide : la dame blanche va de f7 en h5 (Qh5) (évaluation -1.6)
-- Temps restant sur ton horloge : 6:54
+  1. le fou blanc va de c4 en f1 (Bf1) - la tour noire en f8 est attaquée et n'est pas défendue ; la dame noire en h3 est attaquée et n'est pas défendue
+  2. la dame noire va de h3 en h5 (Qh5)
+  3. la tour blanche va de d1 en d4 (Rd4) - la tour noire en f8 est attaquée et n'est pas défendue
+  4. le cavalier noir va de e7 en f5 (Nf5) - la tour blanche en d4 est attaquée par une pièce de moindre valeur
+  5. le cavalier blanc va de e6 en f8 et prend la tour noire (Nxf8) - prise de la tour noire
+- Autre option solide : la tour blanche va de d1 en d2 (Rd2) (évaluation -2.1)
+- Autre option solide : la tour blanche va de e1 en e2 (Re2) (évaluation -3.1)
+- Temps restant sur ton horloge : 6:21
 
