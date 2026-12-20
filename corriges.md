@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-19
+# Corrigés de la séance du 2026-12-20
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,21 +347,24 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188710595174 - coup 28, tu jouais les noirs
-- Ton coup : la tour noire va de h3 en h6 (Rh6)
-- Meilleur coup : la tour noire va de d8 en g8 (échec) (Rg8+)
-- Perte mesurée : 20.0 pion(s) ; évaluation mat en 2 pour toi avant, mat en 2 pour l'adversaire après (profondeur 18)
-- Pourquoi : Après ton coup, l'adversaire avait un mat en 2 coups.
+- Partie : https://www.chess.com/game/live/188802064322 - coup 43, tu jouais les blancs
+- Ton coup : la dame blanche va de b5 en c4 (Qc4)
+- Meilleur coup : la tour blanche va de d5 en e5 et prend le pion noir (échec) (Rdxe5+)
+- Perte mesurée : 18.6 pion(s) ; évaluation +8.7 avant, mat en 3 pour l'adversaire après (profondeur 18)
+- Pourquoi : Après ton coup, l'adversaire avait un mat en 3 coups.
 - Thème (étiquette automatique, approximative) : mat subi
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la tour blanche va de c1 en c8 (échec) (Rc8+)
-  2. la tour noire va de d8 en c8 et prend la tour blanche (Rxc8) - prise de la tour blanche
-  3. la dame blanche va de f5 en c8 et prend la tour noire (échec et mat) (Qxc8#) - prise de la tour noire
+  1. la dame noire va de f7 en f2 (échec) (Qf2+)
+  2. le roi blanc va de g1 en h1 (Kh1)
+  3. la dame noire va de f2 en f1 (échec) (Qf1+)
+  4. la dame blanche va de c4 en f1 et prend la dame noire (Qxf1) - prise de la dame noire
 - Ligne conseillée par le moteur, coup par coup :
-  1. la tour noire va de d8 en g8 (échec) (Rg8+)
-  2. la dame blanche va de f5 en g6 (Qg6) - la tour noire en g8 est attaquée et n'est pas défendue
-  3. la tour noire va de g8 en g6 et prend la dame blanche (échec et mat) (Rxg6#) - prise de la dame blanche
-- Autre option solide : la tour noire va de h3 en h8 (Rhh8) (évaluation +7.6)
-- Autre option solide : la dame noire va de d2 en d7 (Qd7) (évaluation +5.1)
-- Temps restant sur ton horloge : 4:20
+  1. la tour blanche va de d5 en e5 et prend le pion noir (échec) (Rdxe5+) - prise du pion noir
+  2. le roi noir va de e6 en f6 (Kf6) - la tour blanche en e5 est attaquée par une pièce de moindre valeur
+  3. la tour blanche va de e4 en f4 (échec) (Rf4+)
+  4. le roi noir va de f6 en g6 (Kg6) - la tour blanche en e5 est attaquée par une pièce de moindre valeur ; la tour blanche en f4 est attaquée et n'est pas défendue
+  5. la dame blanche va de b5 en d3 (échec) (Qd3+) - la dame noire en f7 est attaquée par une pièce de moindre valeur ; le fou noir en d6 est attaqué et n'est pas défendu
+- Autre option solide : la tour blanche va de d5 en d6 et prend le fou noir (échec) (Rxd6+) (évaluation +0.0)
+- Autre option solide : la tour blanche va de e4 en e5 et prend le pion noir (échec) (Rexe5+) (évaluation -0.2)
+- Temps restant sur ton horloge : 0:58 (moins d'une minute)
 

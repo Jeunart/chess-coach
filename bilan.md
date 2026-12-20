@@ -156,13 +156,13 @@ Le coach explique ces faits avec ses mots, sans rien recalculer.
   - cadeaux de l'adversaire saisis : 2 sur 3
 
 ## Rapides 10 et 15 min : tendance sur 30 jours
-- 217 parties, 51 % de victoires, 2.5 erreur(s) décisive(s) par partie, classement 617 -> 709
-- Types d'erreurs : erreur positionnelle 37 %, pièce laissée en prise 26 %, menace adverse ignorée 10 %, gain de matériel manqué 8 %
-- Phase des erreurs : milieu 329, ouverture 131, finale 93
-- Erreurs décisives avec moins d'une minute à l'horloge : 11 sur 553
-- Parties non gagnées avec au moins 3 pions d'avantage : 63 sur 217
-- Ouvertures les plus jouées avec les blancs : Scotch Game (22V/0N/13D) ; Kings Pawn Opening Kings Knight (5V/0N/4D)
-- Ouvertures les plus jouées avec les noirs : Caro Kann Defense (23V/1N/22D) ; Caro Kann Defense Exchange Variation (6V/1N/3D)
+- 207 parties, 52 % de victoires, 2.6 erreur(s) décisive(s) par partie, classement 569 -> 709
+- Types d'erreurs : erreur positionnelle 38 %, pièce laissée en prise 26 %, menace adverse ignorée 10 %, gain de matériel manqué 8 %
+- Phase des erreurs : milieu 313, ouverture 129, finale 90
+- Erreurs décisives avec moins d'une minute à l'horloge : 11 sur 532
+- Parties non gagnées avec au moins 3 pions d'avantage : 59 sur 207
+- Ouvertures les plus jouées avec les blancs : Scotch Game (22V/0N/12D) ; Kings Pawn Opening Kings Knight (5V/0N/3D)
+- Ouvertures les plus jouées avec les noirs : Caro Kann Defense (23V/1N/21D) ; Caro Kann Defense Exchange Variation (6V/1N/3D)
 
 ## Axes de progression proposés (calculés, à reformuler par le coach)
 1. Pièce laissée en prise - Avant chaque coup, deux questions : « La pièce que je déplace est-elle défendue ? Qu'est-ce que mon coup laisse sans défense ? »
