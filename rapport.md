@@ -1,6 +1,6 @@
-# Rapport du 2026-12-21 : vue d'ensemble
+# Rapport du 2026-12-22 : vue d'ensemble
 
-Généré le 2026-12-21 13:23 (heure de Zurich). Parties du 2026-12-05.
+Généré le 2026-12-22 04:56 (heure de Zurich). Parties du 2026-12-05.
 Chaque partie a son fichier détaillé (récit, moments clés, solutions). Lis seulement celui de la partie demandée.
 
 ## Contrôle des données
