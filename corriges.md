@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-22
+# Corrigés de la séance du 2026-12-23
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,20 +347,24 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188791128094 - coup 18, tu jouais les noirs
-- Ton coup : le cavalier noir va de b4 en a2 (échec) (Na2+)
-- Meilleur coup : la dame noire va de c3 en a1 (échec et mat) (Qa1#)
-- Perte mesurée : 4.2 pion(s) ; évaluation mat en 1 pour toi avant, +5.8 après (profondeur 18)
-- Pourquoi : Tu avais un mat en 1 coup et ton coup l'a laissé passer.
-- Thème (étiquette automatique, approximative) : mat manqué
+- Partie : https://www.chess.com/game/live/188286529094 - coup 7, tu jouais les noirs
+- Ton coup : le fou noir va de f8 en e7 (Be7)
+- Meilleur coup : le pion noir va de h7 en h6 (h6)
+- Perte mesurée : 2.5 pion(s) ; évaluation +1.6 avant, -1.0 après (profondeur 18)
+- Pourquoi : Pas de gain immédiat pour l'adversaire, mais après g4 (dans la suite du moteur) le fou noir en f5 est attaqué par une pièce de moindre valeur : ton coup te fait perdre du temps et de l'initiative.
+- Thème (étiquette automatique, approximative) : erreur positionnelle
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. le roi blanc va de c1 en d1 (Kd1)
-  2. la dame noire va de c3 en a1 (échec) (Qa1+)
-  3. le roi blanc va de d1 en e2 (Ke2) - la dame noire en a1 est attaquée et n'est pas défendue
-  4. la dame noire va de a1 en h1 et prend la tour blanche (Qxh1) - prise de la tour blanche
+  1. le pion blanc va de g2 en g4 (g4) - le fou noir en f5 est attaqué par une pièce de moindre valeur
+  2. le fou noir va de f5 en g6 (Bg6)
+  3. le pion blanc va de h2 en h4 (h4)
+  4. le cavalier noir va de f6 en d5 (Nd5)
 - Ligne conseillée par le moteur, coup par coup :
-  1. la dame noire va de c3 en a1 (échec et mat) (Qa1#)
-- Autre option solide : le cavalier noir va de b4 en a2 (échec) (Na2+) (évaluation +7.9)
-- Autre option solide : la dame noire va de c3 en a3 (échec) (Qa3+) (évaluation +6.9)
-- Temps restant sur ton horloge : 8:21
+  1. le pion noir va de h7 en h6 (h6) - le fou blanc en g5 est attaqué et n'est pas défendu
+  2. le fou blanc va de g5 en h4 (Bh4)
+  3. le fou noir va de f8 en e7 (Be7)
+  4. le roi fait le petit roque (O-O)
+  5. le cavalier noir va de b8 en d7 (Nbd7)
+- Autre option solide : le cavalier noir va de b8 en d7 (Nbd7) (évaluation +1.4)
+- Autre option solide : le pion noir va de h7 en h5 (h5) (évaluation +0.9)
+- Temps restant sur ton horloge : 9:07
 
