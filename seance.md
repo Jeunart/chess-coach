@@ -1,8 +1,8 @@
-# Séance du 2026-12-24
+# Séance du 2026-12-25
 
-Généré le 2026-12-24 12:58 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-25 04:09 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-23 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-24 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
 - Parties importées au total : 1546 (blitz 415, bullet 52, daily 26, rapid 1053)
@@ -341,11 +341,11 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 18 jours) : coup 7 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188785372066
+### Position 17 (révision d'une erreur d'il y a 20 jours) : coup 8 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188703702252
 - Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r2qkbnr/ppp2ppp/3p4/3Pn3/6b1/2N2N2/PPP2PPP/R1BQKB1R_w_KQkq_-_1_7
-- FEN : r2qkbnr/ppp2ppp/3p4/3Pn3/6b1/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 1 7
+- Échiquier : https://lichess.org/analysis/r1b1kb1r/ppppqppp/8/3PNn2/2B5/8/PPP2PPP/RNBQK2R_w_KQkq_-_3_8
+- FEN : r1b1kb1r/ppppqppp/8/3PNn2/2B5/8/PPP2PPP/RNBQK2R w KQkq - 3 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
