@@ -1,6 +1,6 @@
 # Séance du 2026-12-25
 
-Généré le 2026-12-25 04:09 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-25 08:04 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
 ⚠ Aucune partie le 2026-12-24 : la séance porte sur le dernier jour joué (2026-12-05).
 
