@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-25
+# Corrigés de la séance du 2026-12-26
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,24 +347,24 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188703702252 - coup 8, tu jouais les blancs
-- Ton coup : le fou blanc va de c1 en f4 (Bf4)
-- Meilleur coup : le roi fait le petit roque (O-O)
-- Perte mesurée : 3.5 pion(s) ; évaluation +5.2 avant, +1.7 après (profondeur 18)
-- Pourquoi : Pas de gain immédiat pour l'adversaire, mais après d6 (dans la suite du moteur) le cavalier blanc en e5 est attaqué par une pièce de moindre valeur : ton coup te fait perdre du temps et de l'initiative.
-- Thème (étiquette automatique, approximative) : erreur positionnelle
+- Partie : https://www.chess.com/game/live/188657608848 - coup 10, tu jouais les noirs
+- Ton coup : le cavalier noir va de e5 en d3 (échec) (Nd3+)
+- Meilleur coup : le pion noir va de b7 en c6 et prend le pion blanc (bxc6)
+- Perte mesurée : 5.5 pion(s) ; évaluation -0.4 avant, -5.9 après (profondeur 18)
+- Pourquoi : Après ton coup, l'adversaire gagne le cavalier noir en d3 avec cxd3 (échange défavorable pour toi).
+- Thème (étiquette automatique, approximative) : pièce laissée en prise
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. le pion noir va de f7 en f6 (f6) - le cavalier blanc en e5 est attaqué par une pièce de moindre valeur
-  2. le roi fait le petit roque (O-O)
-  3. le pion noir va de f6 en e5 et prend le cavalier blanc (fxe5) - prise du cavalier blanc ; le fou blanc en f4 est attaqué et n'est pas défendu
-  4. le fou blanc va de f4 en e5 et prend le pion noir (Bxe5) - prise du pion noir
+  1. le pion blanc va de c2 en d3 et prend le cavalier noir (cxd3) - prise du cavalier noir
+  2. la dame noire va de a5 en c7 (Qc7)
+  3. la dame blanche va de d1 en a4 (Qa4)
+  4. le pion noir va de b7 en c6 et prend le pion blanc (bxc6) - prise du pion blanc ; le fou blanc en b5 est attaqué par une pièce de moindre valeur
 - Ligne conseillée par le moteur, coup par coup :
-  1. le roi fait le petit roque (O-O)
-  2. la dame noire va de e7 en e5 et prend le cavalier blanc (Qxe5) - prise du cavalier blanc
-  3. la tour blanche va de f1 en e1 (Re1) - la dame noire en e5 est attaquée et n'est pas défendue
-  4. la dame noire va de e5 en e1 et prend la tour blanche (échec) (Qxe1+) - prise de la tour blanche ; la dame blanche en d1 est attaquée et n'est pas défendue
-  5. la dame blanche va de d1 en e1 et prend la dame noire (échec) (Qxe1+) - prise de la dame noire
-- Autre option solide : la dame blanche va de d1 en e2 (Qe2) (évaluation +5.0)
-- Autre option solide : le roi blanc va de e1 en d2 (Kd2) (évaluation +1.8)
-- Temps restant sur ton horloge : 9:16
+  1. le pion noir va de b7 en c6 et prend le pion blanc (bxc6) - prise du pion blanc ; le fou blanc en b5 est attaqué par une pièce de moindre valeur
+  2. le pion blanc va de f2 en f4 (f4) - le cavalier noir en e5 est attaqué et n'est pas défendu
+  3. le pion noir va de c6 en b5 et prend le fou blanc (cxb5) - prise du fou blanc
+  4. le pion blanc va de f4 en e5 et prend le cavalier noir (fxe5) - prise du cavalier noir
+  5. le pion noir va de b5 en b4 (b4) - le cavalier blanc en c3 est attaqué par une pièce de moindre valeur
+- Autre option solide : le cavalier noir va de e5 en c6 et prend le pion blanc (Nxc6) (évaluation -1.2)
+- Autre option solide : le pion noir va de f7 en f6 (f6) (évaluation -3.0)
+- Temps restant sur ton horloge : 8:53
 

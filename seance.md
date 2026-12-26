@@ -1,8 +1,8 @@
-# Séance du 2026-12-25
+# Séance du 2026-12-26
 
-Généré le 2026-12-25 12:49 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-26 04:01 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-24 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-25 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
 - Parties importées au total : 1546 (blitz 415, bullet 52, daily 26, rapid 1053)
@@ -341,11 +341,11 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 20 jours) : coup 8 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188703702252
-- Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/r1b1kb1r/ppppqppp/8/3PNn2/2B5/8/PPP2PPP/RNBQK2R_w_KQkq_-_3_8
-- FEN : r1b1kb1r/ppppqppp/8/3PNn2/2B5/8/PPP2PPP/RNBQK2R w KQkq - 3 8
+### Position 17 (révision d'une erreur d'il y a 22 jours) : coup 10 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188657608848
+- Trait aux noirs : tu joues les noirs
+- Échiquier : https://lichess.org/analysis/r4bnr/pp2kppp/2P1p3/qB1pnb2/8/2N1B3/PPPN1PPP/R2QK2R_b_KQ_-_0_10?color=black
+- FEN : r4bnr/pp2kppp/2P1p3/qB1pnb2/8/2N1B3/PPPN1PPP/R2QK2R b KQ - 0 10
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?
