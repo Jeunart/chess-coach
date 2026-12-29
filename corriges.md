@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-28
+# Corrigés de la séance du 2026-12-29
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,24 +347,24 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188521484910 - coup 27, tu jouais les noirs
-- Ton coup : le fou noir va de g6 en c2 (Bc2)
-- Meilleur coup : le pion noir va de f7 en f5 (f5)
-- Perte mesurée : 2.1 pion(s) ; évaluation +2.6 avant, +0.5 après (profondeur 18)
-- Pourquoi : Pas de gain immédiat pour l'adversaire, mais après Rc1 (dans la suite du moteur) le fou noir en c2 est attaqué et n'est pas défendu : ton coup te fait perdre du temps et de l'initiative.
-- Thème (étiquette automatique, approximative) : erreur positionnelle
+- Partie : https://www.chess.com/game/live/188743070350 - coup 12, tu jouais les noirs
+- Ton coup : le fou noir va de f8 en c5 et prend le pion blanc (Bxc5)
+- Meilleur coup : la tour noire va de a8 en b8 (Rb8)
+- Perte mesurée : 5.6 pion(s) ; évaluation +0.2 avant, -5.3 après (profondeur 18)
+- Pourquoi : Le coup adverse Qb5+ attaque en même temps le fou noir en c5 et le roi noir en e8 : c'est une fourchette.
+- Thème (étiquette automatique, approximative) : fourchette subie
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la tour blanche va de d1 en c1 (Rc1) - le fou noir en c2 est attaqué et n'est pas défendu
-  2. la tour noire va de d7 en d2 et prend le cavalier blanc (Rxd2) - prise du cavalier blanc ; la tour blanche en f2 est attaquée et n'est pas défendue
-  3. la tour blanche va de c1 en c2 et prend le fou noir (Rxc2) - prise du fou noir
-  4. la tour noire va de d2 en d3 (R2d3)
+  1. la dame blanche va de d3 en b5 (échec) (Qb5+) - le fou noir en c5 est attaqué et n'est pas défendu
+  2. le roi noir va de e8 en d8 (Kd8)
+  3. la dame blanche va de b5 en c5 et prend le fou noir (Qxc5) - prise du fou noir
+  4. la dame noire va de f6 en e5 (échec) (Qe5+)
 - Ligne conseillée par le moteur, coup par coup :
-  1. le pion noir va de f7 en f5 (f5)
-  2. le roi blanc va de h1 en h2 (Kh2)
-  3. la tour noire va de d7 en d3 (Rd3)
-  4. le pion blanc va de h3 en h4 (h4) - le cavalier noir en g5 est attaqué par une pièce de moindre valeur
-  5. le cavalier noir va de g5 en h7 (Nh7)
-- Autre option solide : le cavalier noir va de g5 en h7 (Nh7) (évaluation +2.8)
-- Autre option solide : le pion noir va de f7 en f6 (f6) (évaluation +2.6)
-- Temps restant sur ton horloge : 6:31
+  1. la tour noire va de a8 en b8 (Rb8)
+  2. la dame blanche va de d3 en a6 (Qa6)
+  3. la dame noire va de f6 en e5 (échec) (Qe5+)
+  4. le roi blanc va de e1 en f1 (Kf1)
+  5. le fou noir va de f8 en e7 (Be7)
+- Autre option solide : la dame noire va de f6 en e5 (échec) (Qe5+) (évaluation +0.0)
+- Autre option solide : le pion noir va de a7 en a6 (a6) (évaluation -0.7)
+- Temps restant sur ton horloge : 8:53
 
