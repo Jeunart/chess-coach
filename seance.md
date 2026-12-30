@@ -1,13 +1,13 @@
-# Séance du 2026-12-29
+# Séance du 2026-12-30
 
-Généré le 2026-12-29 14:09 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2026-12-30 04:32 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-28 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-29 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
-- Parties importées au total : 1550 (blitz 415, bullet 52, daily 26, rapid 1057)
+- Parties importées au total : 1554 (blitz 418, bullet 52, daily 26, rapid 1058)
 - Parties de la veille importées et analysées : 29
-- ⚠ ANALYSE INCOMPLÈTE : 139 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
+- ⚠ ANALYSE INCOMPLÈTE : 143 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Bilan
@@ -341,11 +341,11 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 24 jours) : coup 12 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188743070350
-- Trait aux noirs : tu joues les noirs
-- Échiquier : https://lichess.org/analysis/r3kb1r/p4ppp/4pq2/2Pp4/8/2NQ4/PPP2PPP/R3K2R_b_KQkq_-_0_12?color=black
-- FEN : r3kb1r/p4ppp/4pq2/2Pp4/8/2NQ4/PPP2PPP/R3K2R b KQkq - 0 12
+### Position 17 (révision d'une erreur d'il y a 24 jours) : coup 17 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188788576150
+- Trait aux blancs : tu joues les blancs
+- Échiquier : https://lichess.org/analysis/2kr2r1/p1p2p1p/2pn4/3p1b2/3B3q/3B1PP1/PPP4P/R2QR1K1_w_-_-_5_17
+- FEN : 2kr2r1/p1p2p1p/2pn4/3p1b2/3B3q/3B1PP1/PPP4P/R2QR1K1 w - - 5 17
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?

@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-29
+# Corrigés de la séance du 2026-12-30
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,24 +347,24 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188743070350 - coup 12, tu jouais les noirs
-- Ton coup : le fou noir va de f8 en c5 et prend le pion blanc (Bxc5)
-- Meilleur coup : la tour noire va de a8 en b8 (Rb8)
-- Perte mesurée : 5.6 pion(s) ; évaluation +0.2 avant, -5.3 après (profondeur 18)
-- Pourquoi : Le coup adverse Qb5+ attaque en même temps le fou noir en c5 et le roi noir en e8 : c'est une fourchette.
-- Thème (étiquette automatique, approximative) : fourchette subie
+- Partie : https://www.chess.com/game/live/188788576150 - coup 17, tu jouais les blancs
+- Ton coup : la dame blanche va de d1 en d2 (Qd2)
+- Meilleur coup : le fou blanc va de d3 en a6 (échec) (Ba6+)
+- Perte mesurée : 6.4 pion(s) ; évaluation +1.6 avant, -4.8 après (profondeur 18)
+- Pourquoi : L'adversaire menaçait le fou blanc en d4 et ton coup n'a pas réglé cette menace : il la prend avec Qxd4+.
+- Thème (étiquette automatique, approximative) : menace adverse ignorée
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la dame blanche va de d3 en b5 (échec) (Qb5+) - le fou noir en c5 est attaqué et n'est pas défendu
-  2. le roi noir va de e8 en d8 (Kd8)
-  3. la dame blanche va de b5 en c5 et prend le fou noir (Qxc5) - prise du fou noir
-  4. la dame noire va de f6 en e5 (échec) (Qe5+)
+  1. la dame noire va de h4 en d4 et prend le fou blanc (échec) (Qxd4+) - prise du fou blanc
+  2. le roi blanc va de g1 en g2 (Kg2)
+  3. le fou noir va de f5 en d3 et prend le fou blanc (Bxd3) - prise du fou blanc
+  4. le pion blanc va de c2 en d3 et prend le fou noir (cxd3) - prise du fou noir
 - Ligne conseillée par le moteur, coup par coup :
-  1. la tour noire va de a8 en b8 (Rb8)
-  2. la dame blanche va de d3 en a6 (Qa6)
-  3. la dame noire va de f6 en e5 (échec) (Qe5+)
-  4. le roi blanc va de e1 en f1 (Kf1)
-  5. le fou noir va de f8 en e7 (Be7)
-- Autre option solide : la dame noire va de f6 en e5 (échec) (Qe5+) (évaluation +0.0)
-- Autre option solide : le pion noir va de a7 en a6 (a6) (évaluation -0.7)
-- Temps restant sur ton horloge : 8:53
+  1. le fou blanc va de d3 en a6 (échec) (Ba6+) - la dame noire en h4 est attaquée et n'est pas défendue
+  2. le roi noir va de c8 en d7 (Kd7)
+  3. la dame blanche va de d1 en d2 (Qd2) - la dame noire en h4 est attaquée et n'est pas défendue
+  4. le fou noir va de f5 en h3 (Bh3)
+  5. le roi blanc va de g1 en h1 (Kh1) - la dame noire en h4 est attaquée et n'est pas défendue
+- Autre option solide : le fou blanc va de d4 en e5 (Be5) (évaluation +1.5)
+- Autre option solide : le fou blanc va de d4 en f2 (Bf2) (évaluation +1.4)
+- Temps restant sur ton horloge : 7:26
 
