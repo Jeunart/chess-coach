@@ -1,4 +1,4 @@
-# Corrigés de la séance du 2026-12-31
+# Corrigés de la séance du 2027-01-01
 
 À lire SEULEMENT après la réponse de l'élève, position par position.
 
@@ -347,24 +347,24 @@
 - Temps restant sur ton horloge : 9:17
 
 ### Position 17 (corrigé)
-- Partie : https://www.chess.com/game/live/188524932280 - coup 49, tu jouais les blancs
-- Ton coup : le pion blanc va de a2 en a3 (a3)
-- Meilleur coup : la tour blanche va de a6 en c6 et prend le cavalier noir (Rxc6)
-- Perte mesurée : 4.9 pion(s) ; évaluation -0.0 avant, -4.9 après (profondeur 18)
-- Pourquoi : Pas de tactique immédiate : ton coup a surtout dégradé ta position ; le meilleur coup était une prise.
-- Thème (étiquette automatique, approximative) : erreur positionnelle
+- Partie : https://www.chess.com/game/live/188773411914 - coup 12, tu jouais les blancs
+- Ton coup : le fou blanc va de e6 en f7 et prend le pion noir (Bxf7)
+- Meilleur coup : le fou blanc va de e6 en b3 (Bb3)
+- Perte mesurée : 3.1 pion(s) ; évaluation +4.1 avant, +1.0 après (profondeur 18)
+- Pourquoi : Le coup adverse Nxc2+ attaque en même temps la tour blanche en a1 et le roi blanc en e1 : c'est une fourchette.
+- Thème (étiquette automatique, approximative) : fourchette subie
 - Ce qui se passe après ton coup (ligne du moteur) :
-  1. la tour noire va de b4 en b3 (échec) (Rb3+)
-  2. le roi blanc va de c3 en c2 (Kc2)
-  3. le cavalier noir va de c6 en d4 (échec) (Nd4+)
-  4. le roi blanc va de c2 en d2 (Kd2)
+  1. le cavalier noir va de b4 en c2 et prend le pion blanc (échec) (Nxc2+) - prise du pion blanc ; la tour blanche en a1 est attaquée et n'est pas défendue
+  2. le roi blanc va de e1 en e2 (Ke2)
+  3. le cavalier noir va de c2 en a1 et prend la tour blanche (Nxa1) - prise de la tour blanche
+  4. le cavalier blanc va de g5 en e6 (échec) (Ne6+) - le fou noir en c5 est attaqué et n'est pas défendu
 - Ligne conseillée par le moteur, coup par coup :
-  1. la tour blanche va de a6 en c6 et prend le cavalier noir (Rxc6) - prise du cavalier noir ; la tour noire en b4 est attaquée et n'est pas défendue
-  2. la tour noire va de b4 en a4 (Ra4) - la tour blanche en c6 est attaquée et n'est pas défendue
-  3. la tour blanche va de c6 en h6 (Rh6)
-  4. le roi noir va de d5 en e5 (Ke5)
-  5. la tour blanche va de h6 en c6 (Rc6)
-- Autre option solide : la tour blanche va de a6 en a3 (Ra3) (évaluation -4.6)
-- Autre option solide : le roi blanc va de c3 en c2 (Kc2) (évaluation -4.7)
-- Temps restant sur ton horloge : 6:13
+  1. le fou blanc va de e6 en b3 (Bb3)
+  2. le cavalier noir va de h6 en g4 (Ng4)
+  3. le roi blanc va de e1 en e2 (Ke2)
+  4. le pion noir va de e4 en e3 (e3)
+  5. le pion blanc va de f2 en f4 (f4)
+- Autre option solide : le cavalier blanc va de b1 en a3 (Na3) (évaluation +3.9)
+- Autre option solide : le roi blanc va de e1 en d1 (Kd1) (évaluation +3.3)
+- Temps restant sur ton horloge : 8:50
 

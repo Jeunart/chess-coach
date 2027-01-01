@@ -1,13 +1,13 @@
-# Séance du 2026-12-31
+# Séance du 2027-01-01
 
-Généré le 2026-12-31 13:45 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
+Généré le 2027-01-01 04:49 (heure de Zurich). Parties étudiées : celles du 2026-12-05.
 
-⚠ Aucune partie le 2026-12-30 : la séance porte sur le dernier jour joué (2026-12-05).
+⚠ Aucune partie le 2026-12-31 : la séance porte sur le dernier jour joué (2026-12-05).
 
 ## Contrôle des données
-- Parties importées au total : 1563 (blitz 422, bullet 52, daily 26, rapid 1063)
+- Parties importées au total : 1566 (blitz 422, bullet 52, daily 26, rapid 1066)
 - Parties de la veille importées et analysées : 29
-- ⚠ ANALYSE INCOMPLÈTE : 152 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
+- ⚠ ANALYSE INCOMPLÈTE : 155 partie(s) en échec (188885417496, 188904029112, 188937150572, 188937253950, 188937512740). Ne pas présenter ce rapport comme complet.
 - Les données publiques de chess.com peuvent avoir jusqu'à 12 h de retard : une partie tardive apparaîtra dans le rapport suivant.
 
 ## Bilan
@@ -341,11 +341,11 @@ Ouvre le lien Lichess (échiquier cliquable ; garde le moteur d'analyse éteint)
 - FEN : r3kbnr/pQ3ppp/2n1p3/3p1b2/3P3q/8/PPP2PPP/RNB1KB1R b KQkq - 0 8
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
-### Position 17 (révision d'une erreur d'il y a 28 jours) : coup 49 d'une partie en rapide
-- Partie : https://www.chess.com/game/live/188524932280
+### Position 17 (révision d'une erreur d'il y a 26 jours) : coup 12 d'une partie en rapide
+- Partie : https://www.chess.com/game/live/188773411914
 - Trait aux blancs : tu joues les blancs
-- Échiquier : https://lichess.org/analysis/8/8/R1n5/3k4/1rp5/2K5/P7/8_w_-_-_2_49
-- FEN : 8/8/R1n5/3k4/1rp5/2K5/P7/8 w - - 2 49
+- Échiquier : https://lichess.org/analysis/r2k3r/pp3ppp/2p1B2n/2b3N1/1n2p3/8/PPP2PPP/RNB1K2R_w_KQ_-_1_12
+- FEN : r2k3r/pp3ppp/2p1B2n/2b3N1/1n2p3/8/PPP2PPP/RNB1K2R w KQ - 1 12
 - Question : Avant de jouer : quels sont les échecs, les prises et les menaces possibles, pour toi comme pour l'adversaire ? Puis dis-moi ton coup.
 
 ## Leçon du jour : L01 - Mes pièces sont-elles protégées ?

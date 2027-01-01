@@ -1,26 +1,26 @@
 # Profil durable de l'élève
 
-Mis à jour le 2026-12-31. Toutes cadences (bullet, blitz, rapide, par correspondance).
+Mis à jour le 2027-01-01. Toutes cadences (bullet, blitz, rapide, par correspondance).
 
 ## Par cadence
-- Rapide : 931 parties, 50 % de victoires, classement actuel 709 (il y a 30 jours : 709)
+- Rapide : 931 parties, 50 % de victoires, classement actuel 709 (il y a 30 jours : 677)
 - Blitz : 402 parties, 48 % de victoires, classement actuel 283 (il y a 30 jours : 283)
 - Bullet : 52 parties, 44 % de victoires, classement actuel 137 (il y a 30 jours : 137)
 - Par correspondance : 36 parties, 50 % de victoires, classement actuel 588 (il y a 30 jours : 588)
 
 ## Erreurs décisives par partie (perte d'au moins 2 pions, position pas déjà perdue)
-- 30 derniers jours : 2.7 (83 parties)
-- 90 derniers jours : 2.8 (942 parties)
-- Tendance : 2.7 sur 30 jours contre 2.7 sur les 30 jours précédents (stable)
+- 30 derniers jours : 2.8 (71 parties)
+- 90 derniers jours : 2.8 (934 parties)
+- Tendance : 2.8 sur 30 jours contre 2.7 sur les 30 jours précédents (stable)
 
 ## Types d'erreurs décisives (30 derniers jours / total)
-- erreur positionnelle : 84 / 1451 (étiquettes automatiques, approximatives)
-- pièce laissée en prise : 59 / 1247 (étiquettes automatiques, approximatives)
-- menace adverse ignorée : 20 / 488 (étiquettes automatiques, approximatives)
-- gain de matériel manqué : 17 / 458 (étiquettes automatiques, approximatives)
-- mat manqué : 17 / 318 (étiquettes automatiques, approximatives)
-- fourchette subie : 21 / 285 (étiquettes automatiques, approximatives)
-- mat subi : 7 / 132 (étiquettes automatiques, approximatives)
+- erreur positionnelle : 70 / 1451 (étiquettes automatiques, approximatives)
+- pièce laissée en prise : 55 / 1247 (étiquettes automatiques, approximatives)
+- menace adverse ignorée : 18 / 488 (étiquettes automatiques, approximatives)
+- gain de matériel manqué : 15 / 458 (étiquettes automatiques, approximatives)
+- mat manqué : 16 / 318 (étiquettes automatiques, approximatives)
+- fourchette subie : 17 / 285 (étiquettes automatiques, approximatives)
+- mat subi : 6 / 132 (étiquettes automatiques, approximatives)
 
 ## Phase de la partie
 - milieu : 2416
