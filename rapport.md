@@ -1,6 +1,6 @@
 # Rapport du 2027-01-02 : vue d'ensemble
 
-Généré le 2027-01-02 04:30 (heure de Zurich). Parties du 2026-12-05.
+Généré le 2027-01-02 08:15 (heure de Zurich). Parties du 2026-12-05.
 Chaque partie a son fichier détaillé (récit, moments clés, solutions). Lis seulement celui de la partie demandée.
 
 ## Contrôle des données
